@@ -1,0 +1,2137 @@
+﻿<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Grupo Awake Brasil | Investimentos em Leilão de Imóveis</title>
+    <meta name="description" content="Grupo Awake Brasil - Especialistas em Investimentos em Leilão de Imóveis desde 2010. Mais de 11 bilhões em ativos geridos e 300+ investidores ativos em todo Brasil.">
+    <link rel="stylesheet" href="themekit/css/bootstrap-grid.css">
+    <link rel="stylesheet" href="themekit/css/style.css">
+    <link rel="stylesheet" href="themekit/css/glide.css">
+    <link rel="stylesheet" href="themekit/css/magnific-popup.css">
+    <link rel="stylesheet" href="themekit/css/content-box.css">
+    <link rel="stylesheet" href="themekit/css/media-box.css">
+    <link rel="stylesheet" href="themekit/css/contact-form.css">
+    <link rel="stylesheet" href="skin.css">
+    <link rel="icon" href="media/favicon.png">
+    <style>
+        /* Reset body e html para começar do topo */
+        html, body {
+            margin: 0 !important;
+            padding: 0 !important;
+            overflow-x: hidden;
+            background-color: transparent !important;
+        }
+        
+        body {
+            background: transparent !important;
+        }
+        
+        main {
+            margin-top: 0 !important;
+            padding-top: 0 !important;
+        }
+        
+        /* Header Transparente e Centralizado - Sobreposto à Hero */
+        nav.menu-classic {
+            position: fixed !important;
+            top: 0;
+            left: 0;
+            right: 0;
+            width: 100%;
+            background-color: transparent !important;
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            transition: all 0.3s ease;
+            padding: 0 !important;
+            margin: 0 !important;
+            z-index: 1000 !important;
+        }
+        
+        nav.menu-classic.scroll-nav {
+            background-color: transparent !important;
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+        }
+        
+        nav.menu-classic .container {
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 80px;
+            height: 80px;
+            width: 100%;
+            max-width: 100%;
+            padding-left: 20px;
+            padding-right: 20px;
+        }
+        
+        .menu-cnt {
+            position: absolute;
+            left: 50%;
+            top: 50%;
+            transform: translate(-50%, -50%);
+            width: auto;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 5;
+            margin: 0;
+            padding: 0;
+        }
+        
+        .menu-btn {
+            position: absolute !important;
+            right: 20px;
+            top: 50%;
+            transform: translateY(-50%);
+            z-index: 10;
+        }
+        
+        #main-menu {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: auto;
+            margin: 0;
+            padding: 0;
+            list-style: none;
+            height: 100%;
+            gap: 30px;
+            position: relative;
+        }
+        
+        #main-menu li {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            height: auto;
+        }
+        
+        #main-menu li a {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            height: auto;
+            line-height: 1.5;
+            padding: 12px 20px;
+        }
+        
+        .menu-cnt .menu-brand {
+            position: absolute;
+            right: calc(100% + 20px);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 0;
+            line-height: 1;
+            height: auto;
+            flex-shrink: 0;
+            top: 50%;
+            transform: translateY(-50%);
+        }
+        
+        .menu-cnt .menu-brand img {
+            max-height: 38px;
+            width: auto;
+            display: block;
+            filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.3));
+        }
+        
+        /* Estilos melhorados para Hero */
+        .hero-image-wrapper:hover img {
+            transform: scale(1.05);
+        }
+        
+        section#home .btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 40px rgba(3, 191, 203, 0.5) !important;
+        }
+        
+        section#home .btn-border:hover {
+            background: rgba(255,255,255,0.2) !important;
+            border-color: rgba(255,255,255,0.7) !important;
+        }
+        
+        /* Alinhamento perfeito dos botões hero */
+        .hero-image-gallery + div {
+            display: flex !important;
+            flex-direction: row !important;
+            justify-content: center !important;
+            align-items: center !important;
+            gap: 12px !important;
+        }
+        
+        .hero-image-gallery + div .btn {
+            display: flex !important;
+            align-items: center !important;
+            justify-content: center !important;
+            height: 48px !important;
+            line-height: 1 !important;
+            box-sizing: border-box !important;
+            margin: 0 !important;
+            padding: 14px 30px !important;
+            font-size: 15px !important;
+            font-weight: 600 !important;
+            border-radius: 8px !important;
+            vertical-align: top !important;
+        }
+        
+        /* Estilos para a Galeria Hero */
+        .hero-image-gallery {
+            position: relative;
+        }
+        
+        .hero-main-image {
+            position: relative;
+            transition: all 0.3s ease;
+            overflow: hidden;
+        }
+        
+        .hero-main-image:hover {
+            transform: translateY(-5px);
+        }
+        
+        .hero-main-image:hover img {
+            transform: scale(1.02);
+        }
+        
+        .hero-main-image img {
+            width: 100%;
+            height: auto;
+            max-height: 450px;
+            object-fit: cover;
+            transition: opacity 0.3s ease, transform 0.5s ease;
+            display: block;
+        }
+        
+        /* Estilos para Ícones e Textos em Linha */
+        .hero-values-inline {
+            margin-top: 20px;
+        }
+        
+        .hero-value-item {
+            transition: all 0.3s ease;
+        }
+        
+        .hero-value-item:hover {
+            transform: translateY(-2px);
+        }
+        
+        .hero-value-item:hover > div:first-child {
+            transform: scale(1.1);
+            box-shadow: 0 5px 15px rgba(3, 191, 203, 0.4);
+        }
+        
+        @media (max-width: 768px) {
+            .hero-values-inline {
+                gap: 15px !important;
+                flex-wrap: wrap !important;
+            }
+            
+            .hero-value-item span {
+                font-size: 12px !important;
+            }
+        }
+        
+        
+        /* Garantir que a hero section comece do topo absoluto */
+        section#home {
+            padding-top: 0 !important;
+            margin-top: 0 !important;
+            position: relative;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100vh;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        section#home .container {
+            padding-top: 0 !important;
+            margin-top: 0 !important;
+            height: 100%;
+            width: 100%;
+            max-width: 1200px;
+            margin-left: auto !important;
+            margin-right: auto !important;
+            padding-left: 20px !important;
+            padding-right: 20px !important;
+        }
+        
+        section#home .row {
+            padding-top: 0 !important;
+            margin-top: 0 !important;
+            height: 100%;
+            width: 100%;
+            margin-left: 0 !important;
+            margin-right: 0 !important;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        section#home .col-lg-5 {
+            flex: 0 0 auto;
+            width: auto;
+            max-width: 500px;
+            padding-left: 20px !important;
+            padding-right: 20px !important;
+        }
+        
+        section#home .row {
+            gap: 20px;
+        }
+        
+        @media (min-width: 992px) {
+            section#home .row {
+                gap: 60px;
+            }
+        }
+        
+        section#home video {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            z-index: 0;
+        }
+        
+        #main-menu li a {
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 12px 20px;
+            color: #ffffff !important;
+            font-weight: 600;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            border-radius: 8px;
+            height: auto;
+        }
+        
+        #main-menu li a:hover {
+            color: #ffffff !important;
+            background-color: rgba(255, 255, 255, 0.2);
+            transform: translateY(-2px);
+        }
+        
+        nav.menu-classic.scroll-nav #main-menu li a {
+            color: #ffffff !important;
+        }
+        
+        nav.menu-classic.scroll-nav #main-menu li a:hover {
+            color: #ffffff !important;
+            background-color: rgba(255, 255, 255, 0.2);
+        }
+        
+        /* Garantir que todos os links do menu sejam brancos */
+        nav.menu-classic #main-menu li a,
+        nav.menu-classic #main-menu li a:link,
+        nav.menu-classic #main-menu li a:visited,
+        nav.menu-classic #main-menu li a:active {
+            color: #ffffff !important;
+        }
+        
+        #main-menu li a::after {
+            content: '';
+            position: absolute;
+            bottom: 8px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 0;
+            height: 2px;
+            background: linear-gradient(135deg, #03BFCB 0%, #0288D1 100%);
+            transition: width 0.3s ease;
+            border-radius: 2px;
+        }
+        
+        #main-menu li a:hover::after {
+            width: 60%;
+        }
+        
+        
+        @media (max-width: 991px) {
+            .menu-cnt {
+                position: relative;
+                left: auto;
+                top: auto;
+                transform: none;
+                justify-content: flex-end;
+            }
+            
+            #main-menu {
+                flex-direction: column;
+                gap: 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div id="preloader"></div>
+    <nav class="menu-classic menu-fixed light" data-menu-anima="fade-in" style="background-color: transparent !important; backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);">
+        <div class="container">
+            <i class="menu-btn"></i>
+            <div class="menu-cnt">
+                <a href="#" class="menu-brand">
+                    <img class="logo-default scroll-hide" src="https://grupoawakebrasil.com/wp-content/uploads/2022/01/cropped-logo-awake-fundotransparente1.png" alt="Grupo Awake Brasil" />
+                    <img class="logo-retina scroll-hide" src="https://grupoawakebrasil.com/wp-content/uploads/2022/01/cropped-logo-awake-fundotransparente1.png" alt="Grupo Awake Brasil" />
+                    <img class="logo-default scroll-show" src="https://grupoawakebrasil.com/wp-content/uploads/2022/01/cropped-logo-awake-fundotransparente1.png" alt="Grupo Awake Brasil" />
+                    <img class="logo-retina scroll-show" src="https://grupoawakebrasil.com/wp-content/uploads/2022/01/cropped-logo-awake-fundotransparente1.png" alt="Grupo Awake Brasil" />
+                </a>
+                <ul id="main-menu">
+                    <li><a href="#home" style="color: #ffffff !important;">Home</a></li>
+                    <li><a href="#sobre" style="color: #ffffff !important;">Sobre</a></li>
+                    <li><a href="#clientes-parceiros" style="color: #ffffff !important;">Clientes</a></li>
+                    <li><a href="#oportunidades" style="color: #ffffff !important;">Oportunidades</a></li>
+                    <li><a href="#contato" style="color: #ffffff !important;">Contato</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <main>
+        <section id="home" class="section-video light" style="position: relative; z-index: 1; padding: 0; margin: 0; top: 0; left: 0; width: 100%; height: 100vh; overflow: hidden; background: transparent;">
+            <video autoplay loop muted poster="https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=1920&h=1080&fit=crop" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover; z-index: 0;">
+                <source src="media/video.mp4" type="video/mp4">
+            </video>
+            <div class="container" style="position: relative; z-index: 2; padding: 0; margin: 0 auto; height: 100%; display: flex; align-items: center; justify-content: center; max-width: 1200px; width: 100%;">
+                <div class="row align-items-center justify-content-center" style="min-height: 100vh; padding: 0; margin: 0 auto; width: 100%; display: flex; justify-content: center; gap: 60px;">
+                    <!-- Carrossel de Imagens à esquerda -->
+                    <div class="col-lg-5 col-md-6" data-anima="fade-left" data-time="1000" style="display: flex; flex-direction: column; justify-content: center; align-items: center; padding: 20px; flex: 0 0 auto; max-width: 500px; order: 1;">
+                        <div class="hero-image-gallery" style="position: relative; max-width: 450px; width: 100%; margin: 0 auto 35px auto;">
+                            <!-- Imagem Principal (Grande) -->
+                            <div class="hero-main-image" style="position: relative; border-radius: 20px; overflow: hidden; box-shadow: 0 25px 60px rgba(0,0,0,0.5); background: rgba(255,255,255,0.05); backdrop-filter: blur(10px); padding: 12px;">
+                                <img id="hero-main-img" src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=800&h=600&fit=crop&q=90" alt="Investimentos Imobiliários" style="width: 100%; height: auto; display: block; border-radius: 15px; transition: transform 0.5s ease;">
+                            </div>
+                        </div>
+                        <div style="display: flex; flex-direction: row; justify-content: center; align-items: center; flex-wrap: nowrap; gap: 12px; width: 100%; max-width: 450px; margin: 0 auto; line-height: 0;">
+                            <a href="#oportunidades" class="btn btn-sm" style="padding: 14px 30px; margin: 0; font-size: 15px; font-weight: 600; line-height: 1; background: linear-gradient(135deg, #03BFCB 0%, #0288D1 100%); border: none; box-shadow: 0 5px 20px rgba(3, 191, 203, 0.3); transition: all 0.3s ease; color: #ffffff; text-decoration: none; border-radius: 8px; display: flex; align-items: center; justify-content: center; flex: 1 1 auto; min-width: 0; height: 48px; text-align: center; white-space: nowrap; box-sizing: border-box;">Ver Oportunidades</a>
+                            <a href="#contato" class="btn btn-sm" style="padding: 14px 30px; margin: 0; font-size: 15px; font-weight: 600; line-height: 1; background: linear-gradient(135deg, #03BFCB 0%, #0288D1 100%); border: none; box-shadow: 0 5px 20px rgba(3, 191, 203, 0.3); transition: all 0.3s ease; color: #ffffff; text-decoration: none; border-radius: 8px; display: flex; align-items: center; justify-content: center; flex: 1 1 auto; min-width: 0; height: 48px; text-align: center; white-space: nowrap; box-sizing: border-box;">Fale Conosco</a>
+                        </div>
+                    </div>
+                    <!-- Texto à direita -->
+                    <div class="col-lg-5 col-md-6" data-anima="fade-right" data-time="1500" style="text-align: left; margin-bottom: 0; padding: 20px; display: flex; flex-direction: column; align-items: flex-start; justify-content: center; flex: 0 0 auto; max-width: 550px; order: 2;">
+                        <h1 style="font-size: 34px; line-height: 1.2; font-weight: 800; margin-bottom: 12px; letter-spacing: -0.5px; color: #ffffff; margin-left: 0; margin-right: 0;">
+                            Desperte o valor dos<br>
+                            <span style="background: linear-gradient(135deg, #03BFCB 0%, #0288D1 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">ativos imobiliários</span>
+                        </h1>
+                        <h2 style="font-size: 22px; line-height: 1.3; font-weight: 600; margin-bottom: 15px; color: #03BFCB; letter-spacing: -0.3px; margin-left: 0; margin-right: 0;">
+                            Alcance excelência com segurança.
+                        </h2>
+                        <p style="font-size: 16px; line-height: 1.6; color: rgba(255,255,255,0.9); margin-bottom: 30px; max-width: 500px;">
+                            Mais de <strong style="color: #03BFCB;">11 bilhões</strong> em ativos geridos e <strong style="color: #03BFCB;">300+ investidores</strong> ativos em todo Brasil.
+                        </p>
+                        <!-- Ícones e Textos em Linha -->
+                        <div class="hero-values-inline" style="display: flex; flex-direction: row; align-items: center; justify-content: flex-start; gap: 25px; width: 100%; max-width: 500px; margin-top: 20px; flex-wrap: nowrap;">
+                            <div class="hero-value-item" style="display: flex; align-items: center; gap: 8px; flex-shrink: 0;">
+                                <div style="width: 28px; height: 28px; background: linear-gradient(135deg, #03BFCB 0%, #0288D1 100%); border-radius: 6px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; box-shadow: 0 3px 10px rgba(3, 191, 203, 0.3);">
+                                    <i class="im-lock" style="font-size: 14px; color: #ffffff;"></i>
+                                </div>
+                                <span style="font-size: 13px; color: #ffffff; font-weight: 600; white-space: nowrap;">Segurança</span>
+                            </div>
+                            <div class="hero-value-item" style="display: flex; align-items: center; gap: 8px; flex-shrink: 0;">
+                                <div style="width: 28px; height: 28px; background: linear-gradient(135deg, #03BFCB 0%, #0288D1 100%); border-radius: 6px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; box-shadow: 0 3px 10px rgba(3, 191, 203, 0.3);">
+                                    <i class="im-handshake" style="font-size: 14px; color: #ffffff;"></i>
+                                </div>
+                                <span style="font-size: 13px; color: #ffffff; font-weight: 600; white-space: nowrap;">Confiança</span>
+                            </div>
+                            <div class="hero-value-item" style="display: flex; align-items: center; gap: 8px; flex-shrink: 0;">
+                                <div style="width: 28px; height: 28px; background: linear-gradient(135deg, #03BFCB 0%, #0288D1 100%); border-radius: 6px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; box-shadow: 0 3px 10px rgba(3, 191, 203, 0.3);">
+                                    <i class="im-bar-chart2" style="font-size: 14px; color: #ffffff;"></i>
+                                </div>
+                                <span style="font-size: 13px; color: #ffffff; font-weight: 600; white-space: nowrap;">Resultados</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        </section>
+        <section class="section-base section-color section-overflow-top" style="position: relative; z-index: 10; margin-top: -150px; padding-top: 40px; padding-bottom: 60px; background: linear-gradient(180deg, #ffffff 0%, #f8f9fa 100%);">
+            <div class="container">
+                <div class="grid-list" data-columns="3" data-columns-md="1" style="gap: 20px;">
+                                    <div class="grid-box">
+                                        <div class="grid-item">
+                            <div class="service-card-modern" style="background: #ffffff; border-radius: 16px; overflow: hidden; box-shadow: 0 10px 40px rgba(0,0,0,0.08); transition: all 0.4s ease; height: 100%; display: flex; flex-direction: column;">
+                                <div class="service-image-wrapper" style="position: relative; overflow: hidden; height: 200px;">
+                                    <div class="service-icon-overlay" style="position: absolute; top: 15px; right: 15px; width: 50px; height: 50px; background: linear-gradient(135deg, #03BFCB 0%, #0288D1 100%); border-radius: 12px; display: flex; align-items: center; justify-content: center; z-index: 2; box-shadow: 0 5px 20px rgba(3, 191, 203, 0.3);">
+                                        <i class="im-hammer" style="font-size: 24px; color: #ffffff;"></i>
+                                    </div>
+                                    <a href="#oportunidades" class="img-box" style="display: block; height: 100%;">
+                                        <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=800&h=500&fit=crop&q=90" alt="Arrematação de Imóveis" style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s ease;" />
+                                    </a>
+                                    <div class="service-image-overlay" style="position: absolute; bottom: 0; left: 0; right: 0; height: 40%; background: linear-gradient(to top, rgba(0,0,0,0.7) 0%, transparent 100%);"></div>
+                                </div>
+                                <div class="service-content" style="padding: 25px; flex-grow: 1; display: flex; flex-direction: column;">
+                                    <h2 style="font-size: 24px; font-weight: 800; color: #1a1a1a; margin-bottom: 15px; line-height: 1.2;">Arrematação de Imóveis</h2>
+                                    <div class="service-info-modern" style="display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 15px;">
+                                        <div class="info-badge" style="background: linear-gradient(135deg, #03BFCB15 0%, #0288D115 100%); border: 1px solid rgba(3, 191, 203, 0.2); border-radius: 6px; padding: 6px 12px; display: flex; align-items: center; gap: 6px;">
+                                            <i class="im-file-text" style="font-size: 12px; color: #03BFCB;"></i>
+                                                <div>
+                                                <span style="display: block; font-size: 10px; color: #666; text-transform: uppercase; letter-spacing: 0.5px; font-weight: 600;">Tipo</span>
+                                                <span style="display: block; font-size: 12px; color: #1a1a1a; font-weight: 700;">Judicial</span>
+                                                    </div>
+                                                </div>
+                                        <div class="info-badge" style="background: linear-gradient(135deg, #03BFCB15 0%, #0288D115 100%); border: 1px solid rgba(3, 191, 203, 0.2); border-radius: 6px; padding: 6px 12px; display: flex; align-items: center; gap: 6px;">
+                                            <i class="im-auction" style="font-size: 12px; color: #03BFCB;"></i>
+                                            <div>
+                                                <span style="display: block; font-size: 10px; color: #666; text-transform: uppercase; letter-spacing: 0.5px; font-weight: 600;">Modalidade</span>
+                                                <span style="display: block; font-size: 12px; color: #1a1a1a; font-weight: 700;">Leilão</span>
+                                            </div>
+                                        </div>
+                                        <div class="info-badge" style="background: linear-gradient(135deg, #03BFCB15 0%, #0288D115 100%); border: 1px solid rgba(3, 191, 203, 0.2); border-radius: 6px; padding: 6px 12px; display: flex; align-items: center; gap: 6px;">
+                                            <i class="im-user" style="font-size: 12px; color: #03BFCB;"></i>
+                                                <div>
+                                                <span style="display: block; font-size: 10px; color: #666; text-transform: uppercase; letter-spacing: 0.5px; font-weight: 600;">Cliente</span>
+                                                <span style="display: block; font-size: 12px; color: #1a1a1a; font-weight: 700;">Investidor</span>
+                                                    </div>
+                                        </div>
+                                    </div>
+                                    <p style="font-size: 14px; line-height: 1.6; color: #555; margin: 0; flex-grow: 1;">
+                                        Assessoria completa para arrematação de imóveis em leilão, na esfera Judicial e Extrajudicial, com análise prévia e acompanhamento de toda documentação.
+                                    </p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="grid-item">
+                            <div class="service-card-modern" style="background: #ffffff; border-radius: 16px; overflow: hidden; box-shadow: 0 10px 40px rgba(0,0,0,0.08); transition: all 0.4s ease; height: 100%; display: flex; flex-direction: column;">
+                                <div class="service-image-wrapper" style="position: relative; overflow: hidden; height: 200px;">
+                                    <div class="service-icon-overlay" style="position: absolute; top: 15px; right: 15px; width: 50px; height: 50px; background: linear-gradient(135deg, #03BFCB 0%, #0288D1 100%); border-radius: 12px; display: flex; align-items: center; justify-content: center; z-index: 2; box-shadow: 0 5px 20px rgba(3, 191, 203, 0.3);">
+                                        <i class="im-building" style="font-size: 24px; color: #ffffff;"></i>
+                                    </div>
+                                    <a href="#sobre" class="img-box" style="display: block; height: 100%;">
+                                        <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=800&h=500&fit=crop&q=90" alt="Gestão de Propriedades" style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s ease;" />
+                                    </a>
+                                    <div class="service-image-overlay" style="position: absolute; bottom: 0; left: 0; right: 0; height: 40%; background: linear-gradient(to top, rgba(0,0,0,0.7) 0%, transparent 100%);"></div>
+                                </div>
+                                <div class="service-content" style="padding: 25px; flex-grow: 1; display: flex; flex-direction: column;">
+                                    <h2 style="font-size: 24px; font-weight: 800; color: #1a1a1a; margin-bottom: 15px; line-height: 1.2;">Gestão de Propriedades</h2>
+                                    <div class="service-info-modern" style="display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 15px;">
+                                        <div class="info-badge" style="background: linear-gradient(135deg, #03BFCB15 0%, #0288D115 100%); border: 1px solid rgba(3, 191, 203, 0.2); border-radius: 6px; padding: 6px 12px; display: flex; align-items: center; gap: 6px;">
+                                            <i class="im-ruler" style="font-size: 12px; color: #03BFCB;"></i>
+                                                <div>
+                                                <span style="display: block; font-size: 10px; color: #666; text-transform: uppercase; letter-spacing: 0.5px; font-weight: 600;">Área</span>
+                                                <span style="display: block; font-size: 12px; color: #1a1a1a; font-weight: 700;">500M m²</span>
+                                                    </div>
+                                                </div>
+                                        <div class="info-badge" style="background: linear-gradient(135deg, #03BFCB15 0%, #0288D115 100%); border: 1px solid rgba(3, 191, 203, 0.2); border-radius: 6px; padding: 6px 12px; display: flex; align-items: center; gap: 6px;">
+                                            <i class="im-gears" style="font-size: 12px; color: #03BFCB;"></i>
+                                            <div>
+                                                <span style="display: block; font-size: 10px; color: #666; text-transform: uppercase; letter-spacing: 0.5px; font-weight: 600;">Tipo</span>
+                                                <span style="display: block; font-size: 12px; color: #1a1a1a; font-weight: 700;">Administração</span>
+                                            </div>
+                                        </div>
+                                        <div class="info-badge" style="background: linear-gradient(135deg, #03BFCB15 0%, #0288D115 100%); border: 1px solid rgba(3, 191, 203, 0.2); border-radius: 6px; padding: 6px 12px; display: flex; align-items: center; gap: 6px;">
+                                            <i class="im-user" style="font-size: 12px; color: #03BFCB;"></i>
+                                            <div>
+                                                <span style="display: block; font-size: 10px; color: #666; text-transform: uppercase; letter-spacing: 0.5px; font-weight: 600;">Cliente</span>
+                                                <span style="display: block; font-size: 12px; color: #1a1a1a; font-weight: 700;">Investidor</span>
+                                    </div>
+                                </div>
+                            </div>
+                                    <p style="font-size: 14px; line-height: 1.6; color: #555; margin: 0; flex-grow: 1;">
+                                        Gestão e administração completa de propriedade imobiliária de investidores, com mais de 500 milhões de metros quadrados administrados.
+                            </p>
+                            </div>
+                        </div>
+                    </div>
+                        <div class="grid-item">
+                            <div class="service-card-modern" style="background: #ffffff; border-radius: 16px; overflow: hidden; box-shadow: 0 10px 40px rgba(0,0,0,0.08); transition: all 0.4s ease; height: 100%; display: flex; flex-direction: column;">
+                                <div class="service-image-wrapper" style="position: relative; overflow: hidden; height: 200px;">
+                                    <div class="service-icon-overlay" style="position: absolute; top: 15px; right: 15px; width: 50px; height: 50px; background: linear-gradient(135deg, #03BFCB 0%, #0288D1 100%); border-radius: 12px; display: flex; align-items: center; justify-content: center; z-index: 2; box-shadow: 0 5px 20px rgba(3, 191, 203, 0.3);">
+                                        <i class="im-bar-chart2" style="font-size: 24px; color: #ffffff;"></i>
+                                    </div>
+                                    <a href="#oportunidades" class="img-box" style="display: block; height: 100%;">
+                                        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&h=500&fit=crop&q=90" alt="Análise de Oportunidades" style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s ease;" />
+                                    </a>
+                                    <div class="service-image-overlay" style="position: absolute; bottom: 0; left: 0; right: 0; height: 40%; background: linear-gradient(to top, rgba(0,0,0,0.7) 0%, transparent 100%);"></div>
+                                </div>
+                                <div class="service-content" style="padding: 25px; flex-grow: 1; display: flex; flex-direction: column;">
+                                    <h2 style="font-size: 24px; font-weight: 800; color: #1a1a1a; margin-bottom: 15px; line-height: 1.2;">Análise de Oportunidades</h2>
+                                    <div class="service-info-modern" style="display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 15px;">
+                                        <div class="info-badge" style="background: linear-gradient(135deg, #03BFCB15 0%, #0288D115 100%); border: 1px solid rgba(3, 191, 203, 0.2); border-radius: 6px; padding: 6px 12px; display: flex; align-items: center; gap: 6px;">
+                                            <i class="im-coins" style="font-size: 12px; color: #03BFCB;"></i>
+                                            <div>
+                                                <span style="display: block; font-size: 10px; color: #666; text-transform: uppercase; letter-spacing: 0.5px; font-weight: 600;">Foco</span>
+                                                <span style="display: block; font-size: 12px; color: #1a1a1a; font-weight: 700;">RCI</span>
+                            </div>
+                        </div>
+                                        <div class="info-badge" style="background: linear-gradient(135deg, #03BFCB15 0%, #0288D115 100%); border: 1px solid rgba(3, 191, 203, 0.2); border-radius: 6px; padding: 6px 12px; display: flex; align-items: center; gap: 6px;">
+                                            <i class="im-user-check" style="font-size: 12px; color: #03BFCB;"></i>
+                                            <div>
+                                                <span style="display: block; font-size: 10px; color: #666; text-transform: uppercase; letter-spacing: 0.5px; font-weight: 600;">Tipo</span>
+                                                <span style="display: block; font-size: 12px; color: #1a1a1a; font-weight: 700;">Personalizado</span>
+                                    </div>
+                                </div>
+                                        <div class="info-badge" style="background: linear-gradient(135deg, #03BFCB15 0%, #0288D115 100%); border: 1px solid rgba(3, 191, 203, 0.2); border-radius: 6px; padding: 6px 12px; display: flex; align-items: center; gap: 6px;">
+                                            <i class="im-user" style="font-size: 12px; color: #03BFCB;"></i>
+                                            <div>
+                                                <span style="display: block; font-size: 10px; color: #666; text-transform: uppercase; letter-spacing: 0.5px; font-weight: 600;">Cliente</span>
+                                                <span style="display: block; font-size: 12px; color: #1a1a1a; font-weight: 700;">Investidor</span>
+                            </div>
+                        </div>
+                                    </div>
+                                    <p style="font-size: 14px; line-height: 1.6; color: #555; margin: 0; flex-grow: 1;">
+                                        Prospectamos oportunidades de acordo com o perfil de investimento, analisando minuciosamente o mercado para obter o melhor Retorno sobre o Capital Investido (RCI).
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+                <hr class="space-lg" style="margin: 10px 0; display: none;" />
+                <div class="row row-fit-lg" data-anima="fade-bottom" data-time="1000" style="align-items: center; margin-top: 0;">
+                    <div class="col-lg-6">
+                        <div class="about-image-wrapper" style="position: relative; border-radius: 20px; overflow: hidden; box-shadow: 0 15px 50px rgba(0,0,0,0.15);">
+                            <ul class="slider light" data-options="arrows:true,nav:false" style="margin: 0;">
+                                <li>
+                                    <a class="img-box img-box-caption lightbox" href="https://images.unsplash.com/photo-1521791136064-7986c2920216?w=800&h=600&fit=crop" data-lightbox-anima="fade-top" style="display: block;">
+                                        <img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?w=800&h=600&fit=crop&q=90" alt="Equipe Awake Brasil" style="width: 100%; height: auto; display: block;">
+                                        <span style="background: linear-gradient(135deg, #03BFCB 0%, #0288D1 100%); padding: 12px 20px; font-weight: 600;">Equipe Awake Brasil</span>
+                                </a>
+                            </li>
+                            <li>
+                                    <a class="img-box img-box-caption lightbox" href="https://images.unsplash.com/photo-1556761175-5973dc0f32e7?w=800&h=600&fit=crop" data-lightbox-anima="fade-top" style="display: block;">
+                                        <img src="https://images.unsplash.com/photo-1556761175-5973dc0f32e7?w=800&h=600&fit=crop&q=90" alt="Escritório Awake" style="width: 100%; height: auto; display: block;">
+                                        <span style="background: linear-gradient(135deg, #03BFCB 0%, #0288D1 100%); padding: 12px 20px; font-weight: 600;">Nossos Escritórios</span>
+                                </a>
+                            </li>
+                        </ul>
+                            <div class="about-badge" style="position: absolute; top: 20px; left: 20px; background: rgba(255,255,255,0.95); backdrop-filter: blur(10px); padding: 15px 20px; border-radius: 12px; box-shadow: 0 5px 20px rgba(0,0,0,0.1); z-index: 10;">
+                                <div style="display: flex; align-items: center; gap: 10px;">
+                                    <div style="width: 50px; height: 50px; background: linear-gradient(135deg, #03BFCB 0%, #0288D1 100%); border-radius: 10px; display: flex; align-items: center; justify-content: center;">
+                                        <i class="im-calendar" style="font-size: 24px; color: #ffffff;"></i>
+                    </div>
+                                                <div>
+                                        <div style="font-size: 12px; color: #666; text-transform: uppercase; letter-spacing: 0.5px; font-weight: 600;">Desde</div>
+                                        <div style="font-size: 24px; font-weight: 800; color: #1a1a1a; line-height: 1;">2010</div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="about-content-modern" style="padding-left: 30px;">
+                            <div class="title" style="margin-bottom: 30px;">
+                                <p style="font-size: 14px; color: #03BFCB; text-transform: uppercase; letter-spacing: 1px; font-weight: 700; margin-bottom: 10px;">Sobre Nós</p>
+                                <h2 style="font-size: 38px; font-weight: 800; color: #1a1a1a; line-height: 1.2; margin-bottom: 0;">Introdução Institucional</h2>
+                        </div>
+                            <div style="margin-bottom: 25px;">
+                                <p style="font-size: 17px; line-height: 1.8; color: #444; margin-bottom: 20px;">
+                                    Desde sua fundação em <strong style="color: #03BFCB;">2010</strong>, a Awake Brasil tem atuado com <strong>visão estratégica</strong> e <strong>disciplina operacional</strong> no segmento de investimentos imobiliários via leilões. Contamos com uma equipe multidisciplinar que incorpora análise de mercado, inteligência documental, suporte jurídico-operacional e gestão patrimonial.
+                                </p>
+                                <p style="font-size: 17px; line-height: 1.8; color: #444; margin-bottom: 0;">
+                                    Nossa missão é clara e ambiciosa: oferecer aos nossos clientes e parceiros <strong>retornos consistentes</strong> por meio de práticas seguras e personalizadas. Com sedes em localidades estratégicas abrangendo as regiões Sul e Sudeste, garantimos <strong>cobertura nacional</strong> e acessibilidade a oportunidades que muitos ainda não identificaram.
+                                </p>
+                        </div>
+                            <div class="about-highlights" style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 15px; margin-top: 30px; margin-bottom: 30px;">
+                                <div class="highlight-box" style="background: linear-gradient(135deg, #03BFCB10 0%, #0288D110 100%); border: 1px solid rgba(3, 191, 203, 0.2); border-radius: 12px; padding: 20px; text-align: center;">
+                                    <i class="im-map" style="font-size: 32px; color: #03BFCB; margin-bottom: 10px; display: block;"></i>
+                                    <div style="font-size: 14px; color: #666; font-weight: 600; margin-bottom: 5px;">Presença Nacional</div>
+                                    <div style="font-size: 16px; color: #1a1a1a; font-weight: 700;">3 Filiais</div>
+                                        </div>
+                                <div class="highlight-box" style="background: linear-gradient(135deg, #03BFCB10 0%, #0288D110 100%); border: 1px solid rgba(3, 191, 203, 0.2); border-radius: 12px; padding: 20px; text-align: center;">
+                                    <i class="im-users" style="font-size: 32px; color: #03BFCB; margin-bottom: 10px; display: block;"></i>
+                                    <div style="font-size: 14px; color: #666; font-weight: 600; margin-bottom: 5px;">Equipe</div>
+                                    <div style="font-size: 16px; color: #1a1a1a; font-weight: 700;">Multidisciplinar</div>
+                                                    </div>
+                                                </div>
+                            <a href="#sobre" class="btn btn-sm" style="display: inline-flex; align-items: center; gap: 8px; margin-top: 10px;">
+                                <span>Saiba mais sobre nós</span>
+                                <i class="im-arrow-right" style="font-size: 14px;"></i>
+                            </a>
+                                            </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="servicos" class="section-base section-color" style="position: relative; background: linear-gradient(135deg, #f8f9fa 0%, #ffffff 100%); overflow: hidden;">
+            <div class="specialty-background" style="position: absolute; top: 0; right: 0; width: 50%; height: 100%; background: url('https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=1200&h=800&fit=crop&q=90') center center/cover; opacity: 0.08; z-index: 0;"></div>
+            <div class="container" style="position: relative; z-index: 1;">
+                <div class="row" data-anima="fade-bottom" data-time="1000" style="align-items: center;">
+                    <div class="col-lg-6">
+                        <div class="title" style="margin-bottom: 30px;">
+                            <p style="font-size: 14px; color: #03BFCB; text-transform: uppercase; letter-spacing: 1px; font-weight: 700; margin-bottom: 10px;">Serviços de Excelência</p>
+                            <h2 style="font-size: 42px; font-weight: 800; color: #1a1a1a; line-height: 1.2; margin-bottom: 0;">Nossa Especialidade</h2>
+                        </div>
+                        <p style="font-size: 17px; line-height: 1.8; color: #444; margin-bottom: 30px;">
+                            Prospectamos oportunidades de acordo com o perfil de investimento, atendendo de forma <strong>personalizada</strong> e com extrema <strong>seriedade</strong> as necessidades de cada investidor, através de um levantamento específico e análise minuciosa do mercado.
+                        </p>
+                        <div class="specialty-highlight" style="background: linear-gradient(135deg, #03BFCB15 0%, #0288D115 100%); border-left: 4px solid #03BFCB; padding: 20px 25px; border-radius: 8px; margin-bottom: 30px;">
+                            <p style="font-size: 16px; line-height: 1.7; color: #555; margin: 0; font-style: italic;">
+                                "Análise criteriosa e personalizada para cada perfil de investidor, garantindo o melhor retorno sobre o capital investido."
+                            </p>
+                            </div>
+                        <a href="#servicos" class="btn btn-sm" style="display: inline-flex; align-items: center; gap: 8px;">
+                            <span>Ver todos os serviços</span>
+                            <i class="im-arrow-right" style="font-size: 14px;"></i>
+                        </a>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="specialty-grid-modern" style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px;">
+                            <div class="specialty-card" style="background: #ffffff; border-radius: 16px; padding: 25px; box-shadow: 0 5px 25px rgba(0,0,0,0.08); transition: all 0.3s ease; border: 1px solid rgba(3, 191, 203, 0.1);">
+                                <div style="width: 60px; height: 60px; background: linear-gradient(135deg, #03BFCB 0%, #0288D1 100%); border-radius: 12px; display: flex; align-items: center; justify-content: center; margin-bottom: 20px; box-shadow: 0 5px 15px rgba(3, 191, 203, 0.25);">
+                                    <i class="im-bar-chart2" style="font-size: 28px; color: #ffffff;"></i>
+                    </div>
+                                <h3 style="font-size: 20px; font-weight: 700; color: #1a1a1a; margin-bottom: 10px;">Análise de Mercado</h3>
+                                <p style="font-size: 14px; line-height: 1.6; color: #666; margin: 0;">Levantamento completo de dados e análise minuciosa do mercado imobiliário.</p>
+                </div>
+                            <div class="specialty-card" style="background: #ffffff; border-radius: 16px; padding: 25px; box-shadow: 0 5px 25px rgba(0,0,0,0.08); transition: all 0.3s ease; border: 1px solid rgba(3, 191, 203, 0.1);">
+                                <div style="width: 60px; height: 60px; background: linear-gradient(135deg, #03BFCB 0%, #0288D1 100%); border-radius: 12px; display: flex; align-items: center; justify-content: center; margin-bottom: 20px; box-shadow: 0 5px 15px rgba(3, 191, 203, 0.25);">
+                                    <i class="im-security-camera" style="font-size: 28px; color: #ffffff;"></i>
+                                        </div>
+                                <h3 style="font-size: 20px; font-weight: 700; color: #1a1a1a; margin-bottom: 10px;">Segurança Jurídica</h3>
+                                <p style="font-size: 14px; line-height: 1.6; color: #666; margin: 0;">Processos desde a vista dos autos processuais até a regularização completa.</p>
+                                    </div>
+                            <div class="specialty-card" style="background: #ffffff; border-radius: 16px; padding: 25px; box-shadow: 0 5px 25px rgba(0,0,0,0.08); transition: all 0.3s ease; border: 1px solid rgba(3, 191, 203, 0.1);">
+                                <div style="width: 60px; height: 60px; background: linear-gradient(135deg, #03BFCB 0%, #0288D1 100%); border-radius: 12px; display: flex; align-items: center; justify-content: center; margin-bottom: 20px; box-shadow: 0 5px 15px rgba(3, 191, 203, 0.25);">
+                                    <i class="im-gears" style="font-size: 28px; color: #ffffff;"></i>
+                                </div>
+                                <h3 style="font-size: 20px; font-weight: 700; color: #1a1a1a; margin-bottom: 10px;">Gestão Completa</h3>
+                                <p style="font-size: 14px; line-height: 1.6; color: #666; margin: 0;">Administração completa de propriedades com acompanhamento especializado.</p>
+                                        </div>
+                            <div class="specialty-card" style="background: #ffffff; border-radius: 16px; padding: 25px; box-shadow: 0 5px 25px rgba(0,0,0,0.08); transition: all 0.3s ease; border: 1px solid rgba(3, 191, 203, 0.1);">
+                                <div style="width: 60px; height: 60px; background: linear-gradient(135deg, #03BFCB 0%, #0288D1 100%); border-radius: 12px; display: flex; align-items: center; justify-content: center; margin-bottom: 20px; box-shadow: 0 5px 15px rgba(3, 191, 203, 0.25);">
+                                    <i class="im-data-refresh" style="font-size: 28px; color: #ffffff;"></i>
+                                    </div>
+                                <h3 style="font-size: 20px; font-weight: 700; color: #1a1a1a; margin-bottom: 10px;">Atualização Contínua</h3>
+                                <p style="font-size: 14px; line-height: 1.6; color: #666; margin: 0;">Monitoramento constante de oportunidades e atualização de portfólio.</p>
+                                </div>
+                            <div class="specialty-card" style="background: #ffffff; border-radius: 16px; padding: 25px; box-shadow: 0 5px 25px rgba(0,0,0,0.08); transition: all 0.3s ease; border: 1px solid rgba(3, 191, 203, 0.1);">
+                                <div style="width: 60px; height: 60px; background: linear-gradient(135deg, #03BFCB 0%, #0288D1 100%); border-radius: 12px; display: flex; align-items: center; justify-content: center; margin-bottom: 20px; box-shadow: 0 5px 15px rgba(3, 191, 203, 0.25);">
+                                    <i class="im-support" style="font-size: 28px; color: #ffffff;"></i>
+                            </div>
+                                <h3 style="font-size: 20px; font-weight: 700; color: #1a1a1a; margin-bottom: 10px;">Equipe de Elite</h3>
+                                <p style="font-size: 14px; line-height: 1.6; color: #666; margin: 0;">Profissionais especializados e experientes em investimentos imobiliários.</p>
+                        </div>
+                            <div class="specialty-card" style="background: #ffffff; border-radius: 16px; padding: 25px; box-shadow: 0 5px 25px rgba(0,0,0,0.08); transition: all 0.3s ease; border: 1px solid rgba(3, 191, 203, 0.1);">
+                                <div style="width: 60px; height: 60px; background: linear-gradient(135deg, #03BFCB 0%, #0288D1 100%); border-radius: 12px; display: flex; align-items: center; justify-content: center; margin-bottom: 20px; box-shadow: 0 5px 15px rgba(3, 191, 203, 0.25);">
+                                    <i class="im-coins" style="font-size: 28px; color: #ffffff;"></i>
+                                </div>
+                                <h3 style="font-size: 20px; font-weight: 700; color: #1a1a1a; margin-bottom: 10px;">Melhor RCI</h3>
+                                <p style="font-size: 14px; line-height: 1.6; color: #666; margin: 0;">Retorno sobre capital investido otimizado através de análise criteriosa.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="equipe" class="section-base section-color" style="background: #ffffff; padding: 60px 0;">
+            <div class="container">
+                <div class="title" data-anima="fade-bottom" data-time="1000" style="text-align: center; margin-bottom: 50px;">
+                    <p style="font-size: 14px; color: #03BFCB; text-transform: uppercase; letter-spacing: 1px; font-weight: 700; margin-bottom: 10px;">Nossos Departamentos</p>
+                    <h2 style="font-size: 42px; font-weight: 800; color: #1a1a1a; line-height: 1.2; margin-bottom: 0;">O Que Fazemos Melhor</h2>
+                </div>
+                <div class="tab-box" data-tab-anima="fade-bottom" data-anima="fade-bottom" data-time="1000" style="max-width: 1200px; margin: 0 auto; position: relative;">
+                    <ul class="tab-nav" style="display: flex; justify-content: center; gap: 10px; border-bottom: 2px solid #f0f0f0; margin-bottom: 40px; padding: 0; list-style: none; position: relative; z-index: 1;">
+                        <li style="margin: 0;"><a href="#" style="display: block; padding: 12px 25px; font-weight: 600; color: #666; transition: all 0.3s ease; border-radius: 8px 8px 0 0; text-decoration: none;">Administrativo</a></li>
+                        <li style="margin: 0;"><a href="#" style="display: block; padding: 12px 25px; font-weight: 600; color: #666; transition: all 0.3s ease; border-radius: 8px 8px 0 0; text-decoration: none;">Jurídico</a></li>
+                        <li class="active" style="margin: 0;"><a href="#" style="display: block; padding: 12px 25px; font-weight: 700; color: #03BFCB; position: relative; border-radius: 8px 8px 0 0; text-decoration: none;">Comercial</a></li>
+                    </ul>
+                    <div class="panel active">
+                        <div class="department-cards-grid" style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; margin: 0;">
+                            <div class="department-card-refined" style="background: #ffffff; border-radius: 12px; padding: 20px; box-shadow: 0 3px 15px rgba(0,0,0,0.08); border: 1px solid rgba(3, 191, 203, 0.1); transition: all 0.3s ease; height: 100%;">
+                                <i class="im-bar-chart2" style="font-size: 36px; color: #03BFCB; margin-bottom: 15px; display: block; transition: all 0.3s ease;"></i>
+                                        <div class="caption">
+                                    <h2 style="font-size: 18px; font-weight: 700; color: #1a1a1a; margin-bottom: 10px; line-height: 1.3;">Análise de Mercado</h2>
+                                    <p style="font-size: 14px; line-height: 1.6; color: #666; margin: 0;">
+                                        Considera o potencial de comercialização do lote no mercado e valor de venda forçada para liquidez.
+                                    </p>
+                                        </div>
+                                    </div>
+                            <div class="department-card-refined" style="background: #ffffff; border-radius: 12px; padding: 20px; box-shadow: 0 3px 15px rgba(0,0,0,0.08); border: 1px solid rgba(3, 191, 203, 0.1); transition: all 0.3s ease; height: 100%;">
+                                <i class="im-business-man" style="font-size: 36px; color: #03BFCB; margin-bottom: 15px; display: block; transition: all 0.3s ease;"></i>
+                                <div class="caption">
+                                    <h2 style="font-size: 18px; font-weight: 700; color: #1a1a1a; margin-bottom: 10px; line-height: 1.3;">Portfólio Personalizado</h2>
+                                    <p style="font-size: 14px; line-height: 1.6; color: #666; margin: 0;">
+                                        Levantamento personalizado de informações para estruturação do portfólio de Fundos de Investimentos.
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="department-card-refined" style="background: #ffffff; border-radius: 12px; padding: 20px; box-shadow: 0 3px 15px rgba(0,0,0,0.08); border: 1px solid rgba(3, 191, 203, 0.1); transition: all 0.3s ease; height: 100%;">
+                                <i class="im-coins" style="font-size: 36px; color: #03BFCB; margin-bottom: 15px; display: block; transition: all 0.3s ease;"></i>
+                                        <div class="caption">
+                                    <h2 style="font-size: 18px; font-weight: 700; color: #1a1a1a; margin-bottom: 10px; line-height: 1.3;">Expectativas do Investidor</h2>
+                                    <p style="font-size: 14px; line-height: 1.6; color: #666; margin: 0;">
+                                        Adequação com as necessidades e expectativas de cada investidor.
+                                    </p>
+                                        </div>
+                                    </div>
+                            <div class="department-card-refined" style="background: #ffffff; border-radius: 12px; padding: 20px; box-shadow: 0 3px 15px rgba(0,0,0,0.08); border: 1px solid rgba(3, 191, 203, 0.1); transition: all 0.3s ease; height: 100%;">
+                                <i class="im-support" style="font-size: 36px; color: #03BFCB; margin-bottom: 15px; display: block; transition: all 0.3s ease;"></i>
+                                <div class="caption">
+                                    <h2 style="font-size: 18px; font-weight: 700; color: #1a1a1a; margin-bottom: 10px; line-height: 1.3;">Atendimento Especializado</h2>
+                                    <p style="font-size: 14px; line-height: 1.6; color: #666; margin: 0;">
+                                        Equipe de vendas responsável pela administração das operações de negócios.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="panel">
+                        <div class="department-cards-grid" style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; margin: 0;">
+                            <div class="department-card-refined" style="background: #ffffff; border-radius: 12px; padding: 20px; box-shadow: 0 3px 15px rgba(0,0,0,0.08); border: 1px solid rgba(3, 191, 203, 0.1); transition: all 0.3s ease; height: 100%;">
+                                <i class="im-security-camera" style="font-size: 36px; color: #03BFCB; margin-bottom: 15px; display: block; transition: all 0.3s ease;"></i>
+                                        <div class="caption">
+                                    <h2 style="font-size: 18px; font-weight: 700; color: #1a1a1a; margin-bottom: 10px; line-height: 1.3;">Especialização em Pregões</h2>
+                                    <p style="font-size: 14px; line-height: 1.6; color: #666; margin: 0;">
+                                        Especializado em pregões imobiliários atuando nos processos desde a vista dos Autos Processuais.
+                                    </p>
+                                        </div>
+                                    </div>
+                            <div class="department-card-refined" style="background: #ffffff; border-radius: 12px; padding: 20px; box-shadow: 0 3px 15px rgba(0,0,0,0.08); border: 1px solid rgba(3, 191, 203, 0.1); transition: all 0.3s ease; height: 100%;">
+                                <i class="im-pen" style="font-size: 36px; color: #03BFCB; margin-bottom: 15px; display: block; transition: all 0.3s ease;"></i>
+                                <div class="caption">
+                                    <h2 style="font-size: 18px; font-weight: 700; color: #1a1a1a; margin-bottom: 10px; line-height: 1.3;">Carta de Arrematação</h2>
+                                    <p style="font-size: 14px; line-height: 1.6; color: #666; margin: 0;">
+                                        Emissão da Carta de Arrematação, baixa de penhoras, imissão na Posse e Registro do Imóvel.
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="department-card-refined" style="background: #ffffff; border-radius: 12px; padding: 20px; box-shadow: 0 3px 15px rgba(0,0,0,0.08); border: 1px solid rgba(3, 191, 203, 0.1); transition: all 0.3s ease; height: 100%;">
+                                <i class="im-gears" style="font-size: 36px; color: #03BFCB; margin-bottom: 15px; display: block; transition: all 0.3s ease;"></i>
+                                        <div class="caption">
+                                    <h2 style="font-size: 18px; font-weight: 700; color: #1a1a1a; margin-bottom: 10px; line-height: 1.3;">Estruturação Jurídica</h2>
+                                    <p style="font-size: 14px; line-height: 1.6; color: #666; margin: 0;">
+                                        Acompanhamento para a modelagem de Fundos de Investimentos, Gestão de Ativos e Patrimoniais.
+                                    </p>
+                                        </div>
+                                    </div>
+                            <div class="department-card-refined" style="background: #ffffff; border-radius: 12px; padding: 20px; box-shadow: 0 3px 15px rgba(0,0,0,0.08); border: 1px solid rgba(3, 191, 203, 0.1); transition: all 0.3s ease; height: 100%;">
+                                <i class="im-support" style="font-size: 36px; color: #03BFCB; margin-bottom: 15px; display: block; transition: all 0.3s ease;"></i>
+                                <div class="caption">
+                                    <h2 style="font-size: 18px; font-weight: 700; color: #1a1a1a; margin-bottom: 10px; line-height: 1.3;">Suporte Completo</h2>
+                                    <p style="font-size: 14px; line-height: 1.6; color: #666; margin: 0;">
+                                        Toda estruturação jurídica e acompanhamento necessário para seus investimentos.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="panel">
+                        <div class="department-cards-grid" style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; margin: 0;">
+                            <div class="department-card-refined" style="background: #ffffff; border-radius: 12px; padding: 20px; box-shadow: 0 3px 15px rgba(0,0,0,0.08); border: 1px solid rgba(3, 191, 203, 0.1); transition: all 0.3s ease; height: 100%;">
+                                <i class="im-bar-chart2" style="font-size: 36px; color: #03BFCB; margin-bottom: 15px; display: block; transition: all 0.3s ease;"></i>
+                                        <div class="caption">
+                                    <h2 style="font-size: 18px; font-weight: 700; color: #1a1a1a; margin-bottom: 10px; line-height: 1.3;">Análise Prévia</h2>
+                                    <p style="font-size: 14px; line-height: 1.6; color: #666; margin: 0;">
+                                        Responsável pela análise prévia dos lotes e acompanhamento de toda documentação.
+                                    </p>
+                                        </div>
+                                    </div>
+                            <div class="department-card-refined" style="background: #ffffff; border-radius: 12px; padding: 20px; box-shadow: 0 3px 15px rgba(0,0,0,0.08); border: 1px solid rgba(3, 191, 203, 0.1); transition: all 0.3s ease; height: 100%;">
+                                <i class="im-data-refresh" style="font-size: 36px; color: #03BFCB; margin-bottom: 15px; display: block; transition: all 0.3s ease;"></i>
+                                <div class="caption">
+                                    <h2 style="font-size: 18px; font-weight: 700; color: #1a1a1a; margin-bottom: 10px; line-height: 1.3;">Análise de Campo</h2>
+                                    <p style="font-size: 14px; line-height: 1.6; color: #666; margin: 0;">
+                                        Equipe de campo analisa região, localização, estado do bem, potencial construtivo e ocupação.
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="department-card-refined" style="background: #ffffff; border-radius: 12px; padding: 20px; box-shadow: 0 3px 15px rgba(0,0,0,0.08); border: 1px solid rgba(3, 191, 203, 0.1); transition: all 0.3s ease; height: 100%;">
+                                <i class="im-coins" style="font-size: 36px; color: #03BFCB; margin-bottom: 15px; display: block; transition: all 0.3s ease;"></i>
+                                        <div class="caption">
+                                    <h2 style="font-size: 18px; font-weight: 700; color: #1a1a1a; margin-bottom: 10px; line-height: 1.3;">Análise Financeira</h2>
+                                    <p style="font-size: 14px; line-height: 1.6; color: #666; margin: 0;">
+                                        Análise sobre rentabilidade, lucros brutos, lucros líquidos e Retorno sobre Capital Investido (RCI).
+                                    </p>
+                                        </div>
+                                    </div>
+                            <div class="department-card-refined" style="background: #ffffff; border-radius: 12px; padding: 20px; box-shadow: 0 3px 15px rgba(0,0,0,0.08); border: 1px solid rgba(3, 191, 203, 0.1); transition: all 0.3s ease; height: 100%;">
+                                <i class="im-business-man" style="font-size: 36px; color: #03BFCB; margin-bottom: 15px; display: block; transition: all 0.3s ease;"></i>
+                                <div class="caption">
+                                    <h2 style="font-size: 18px; font-weight: 700; color: #1a1a1a; margin-bottom: 10px; line-height: 1.3;">Projeções e Índices</h2>
+                                    <p style="font-size: 14px; line-height: 1.6; color: #666; margin: 0;">
+                                        Comparativos e cruzamentos de investimentos futuros e paralelos, projeções e índices.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="section-base" style="background: linear-gradient(180deg, #ffffff 0%, #f8f9fa 100%); padding: 80px 0;">
+            <div class="container">
+                <div class="row align-items-stretch" data-anima="fade-bottom" data-time="1000" style="margin-bottom: 80px;">
+                    <div class="col-lg-5" style="display: flex;">
+                        <div class="trajectory-image-wrapper" style="position: relative; border-radius: 20px; overflow: hidden; box-shadow: 0 15px 50px rgba(0,0,0,0.15); width: 100%; display: flex; align-items: stretch;">
+                            <img src="https://images.unsplash.com/photo-1556761175-5973dc0f32e7?w=1000&h=1200&fit=crop&q=90" alt="Gestão de Ativos Imobiliários" style="width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.5s ease;" />
+                            <div class="image-overlay-gradient" style="position: absolute; bottom: 0; left: 0; right: 0; height: 50%; background: linear-gradient(to top, rgba(0,0,0,0.6) 0%, transparent 100%);"></div>
+                        </div>
+                    </div>
+                    <div class="col-lg-7">
+                        <div class="title" style="margin-bottom: 30px;">
+                            <p style="font-size: 14px; color: #03BFCB; text-transform: uppercase; letter-spacing: 1px; font-weight: 700; margin-bottom: 10px;">Nossa Trajetória</p>
+                            <h2 style="font-size: 42px; font-weight: 800; color: #1a1a1a; line-height: 1.2; margin-bottom: 0;">Credibilidade e Indicadores de Desempenho</h2>
+                        </div>
+                        <p style="font-size: 17px; line-height: 1.8; color: #444; margin-bottom: 40px;">
+                            Nossa trajetória é marcada por marcos expressivos e concretos. Esses indicadores não representam apenas volume, mas refletem nossa capacidade de estruturar operações robustas, mitigar riscos e implementar estratégias de valorização com eficácia.
+                        </p>
+                        <div class="indicators-grid" style="display: grid; grid-template-columns: 1fr; gap: 20px;">
+                            <div class="indicator-card" style="background: linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%); border-left: 4px solid #03BFCB; border-radius: 12px; padding: 25px; box-shadow: 0 5px 25px rgba(0,0,0,0.08); transition: all 0.3s ease;">
+                                <div style="display: flex; align-items: center; gap: 20px;">
+                                    <div style="width: 60px; height: 60px; background: linear-gradient(135deg, #03BFCB 0%, #0288D1 100%); border-radius: 12px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; box-shadow: 0 5px 15px rgba(3, 191, 203, 0.25);">
+                                        <i class="im-coins" style="font-size: 28px; color: #ffffff;"></i>
+                        </div>
+                                    <div style="flex-grow: 1;">
+                                        <div style="font-size: 24px; font-weight: 800; color: #03BFCB; margin-bottom: 5px;">R$ 11+ Bilhões</div>
+                                        <div style="font-size: 15px; color: #666; line-height: 1.5;">Em ativos sob gestão</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="indicator-card" style="background: linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%); border-left: 4px solid #03BFCB; border-radius: 12px; padding: 25px; box-shadow: 0 5px 25px rgba(0,0,0,0.08); transition: all 0.3s ease;">
+                                <div style="display: flex; align-items: center; gap: 20px;">
+                                    <div style="width: 60px; height: 60px; background: linear-gradient(135deg, #03BFCB 0%, #0288D1 100%); border-radius: 12px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; box-shadow: 0 5px 15px rgba(3, 191, 203, 0.25);">
+                                        <i class="im-bar-chart2" style="font-size: 28px; color: #ffffff;"></i>
+                                    </div>
+                                    <div style="flex-grow: 1;">
+                                        <div style="font-size: 24px; font-weight: 800; color: #03BFCB; margin-bottom: 5px;">500+ Mil m²</div>
+                                        <div style="font-size: 15px; color: #666; line-height: 1.5;">De patrimônio imobiliário administrado</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="indicator-card" style="background: linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%); border-left: 4px solid #03BFCB; border-radius: 12px; padding: 25px; box-shadow: 0 5px 25px rgba(0,0,0,0.08); transition: all 0.3s ease;">
+                                <div style="display: flex; align-items: center; gap: 20px;">
+                                    <div style="width: 60px; height: 60px; background: linear-gradient(135deg, #03BFCB 0%, #0288D1 100%); border-radius: 12px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; box-shadow: 0 5px 15px rgba(3, 191, 203, 0.25);">
+                                        <i class="im-users" style="font-size: 28px; color: #ffffff;"></i>
+                                    </div>
+                                    <div style="flex-grow: 1;">
+                                        <div style="font-size: 24px; font-weight: 800; color: #03BFCB; margin-bottom: 5px;">300+ Investidores</div>
+                                        <div style="font-size: 15px; color: #666; line-height: 1.5;">Ativos que confiam em nossa metodologia</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="row align-items-center" data-anima="fade-bottom" data-time="1000" style="margin-top: 0;">
+                    <div class="col-lg-6 order-lg-2">
+                        <div class="partners-image-wrapper" style="position: relative; border-radius: 20px; overflow: hidden; box-shadow: 0 15px 50px rgba(0,0,0,0.15);">
+                            <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?w=800&h=600&fit=crop&q=90" alt="Rede de Parceiros" style="width: 100%; height: auto; display: block; transition: transform 0.5s ease;" />
+                            <div class="image-overlay-gradient" style="position: absolute; bottom: 0; left: 0; right: 0; height: 50%; background: linear-gradient(to top, rgba(0,0,0,0.6) 0%, transparent 100%);"></div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 order-lg-1">
+                        <div class="title" style="margin-bottom: 30px;">
+                            <p style="font-size: 14px; color: #03BFCB; text-transform: uppercase; letter-spacing: 1px; font-weight: 700; margin-bottom: 10px;">Amplie Seus Negócios</p>
+                            <h2 style="font-size: 42px; font-weight: 800; color: #1a1a1a; line-height: 1.2; margin-bottom: 0;">Rede de Parceiros e Representantes Credenciados</h2>
+                        </div>
+                        <p style="font-size: 17px; line-height: 1.8; color: #444; margin-bottom: 30px;">
+                            Mantemos uma rede qualificada de agentes credenciados e parceiros estratégicos com atuação local e respaldo institucional da Awake Brasil. Essa rede permite tanto o atendimento local quanto o respaldo institucional centralizado.
+                        </p>
+                        <div class="partners-benefits" style="margin-bottom: 35px;">
+                            <div style="display: flex; align-items: start; gap: 15px; margin-bottom: 20px;">
+                                <div style="width: 40px; height: 40px; background: linear-gradient(135deg, #03BFCB15 0%, #0288D115 100%); border-radius: 10px; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+                                    <i class="im-check" style="font-size: 20px; color: #03BFCB;"></i>
+                                </div>
+                                <div>
+                                    <div style="font-size: 16px; font-weight: 700; color: #1a1a1a; margin-bottom: 5px;">Oportunidades Exclusivas</div>
+                                    <div style="font-size: 15px; color: #666; line-height: 1.6;">Acesso a portfólio pré-avaliado de investimentos imobiliários</div>
+                                </div>
+                            </div>
+                            <div style="display: flex; align-items: start; gap: 15px; margin-bottom: 20px;">
+                                <div style="width: 40px; height: 40px; background: linear-gradient(135deg, #03BFCB15 0%, #0288D115 100%); border-radius: 10px; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+                                    <i class="im-check" style="font-size: 20px; color: #03BFCB;"></i>
+                                </div>
+                                <div>
+                                    <div style="font-size: 16px; font-weight: 700; color: #1a1a1a; margin-bottom: 5px;">Suporte Institucional</div>
+                                    <div style="font-size: 15px; color: #666; line-height: 1.6;">Respaldo completo da Awake Brasil em todas as operações</div>
+                                </div>
+                            </div>
+                            <div style="display: flex; align-items: start; gap: 15px;">
+                                <div style="width: 40px; height: 40px; background: linear-gradient(135deg, #03BFCB15 0%, #0288D115 100%); border-radius: 10px; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+                                    <i class="im-check" style="font-size: 20px; color: #03BFCB;"></i>
+                                </div>
+                                <div>
+                                    <div style="font-size: 16px; font-weight: 700; color: #1a1a1a; margin-bottom: 5px;">Capacitação Contínua</div>
+                                    <div style="font-size: 15px; color: #666; line-height: 1.6;">Treinamentos e materiais de apoio para excelência operacional</div>
+                                </div>
+                            </div>
+                        </div>
+                        <a href="#agente-credenciado" class="btn btn-sm" style="display: inline-flex; align-items: center; gap: 8px;">
+                            <span>Seja um Agente Credenciado</span>
+                            <i class="im-arrow-right" style="font-size: 14px;"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="section-base section-color">
+            <div class="container">
+                <div class="title" data-anima="fade-bottom" data-time="1000" style="text-align: center; margin-bottom: 60px;">
+                    <p style="font-size: 14px; color: #03BFCB; text-transform: uppercase; letter-spacing: 1px; font-weight: 700; margin-bottom: 10px;">Nossa Metodologia</p>
+                    <h2 style="font-size: 42px; font-weight: 800; color: #1a1a1a; line-height: 1.2; margin-bottom: 0;">Nosso Processo de Trabalho</h2>
+                </div>
+                <div class="process-steps-modern" style="position: relative; max-width: 1000px; margin: 0 auto;">
+                    <div class="process-line" style="position: absolute; left: 60px; top: 0; bottom: 0; width: 3px; background: linear-gradient(180deg, #03BFCB 0%, #0288D1 100%); z-index: 0; border-radius: 2px;"></div>
+                    <div class="process-steps-container" style="position: relative; z-index: 1;">
+                        <div class="process-step-card" style="display: flex; gap: 30px; margin-bottom: 50px; position: relative;">
+                            <div class="step-number-wrapper" style="flex-shrink: 0; width: 120px; display: flex; justify-content: center; align-items: flex-start; padding-top: 5px;">
+                                <div class="step-number" style="width: 60px; height: 60px; background: linear-gradient(135deg, #03BFCB 0%, #0288D1 100%); border-radius: 50%; display: flex; align-items: center; justify-content: center; box-shadow: 0 8px 25px rgba(3, 191, 203, 0.3); position: relative; z-index: 2;">
+                                    <span style="font-size: 24px; font-weight: 800; color: #ffffff;">1</span>
+                                </div>
+                            </div>
+                            <div class="step-content" style="flex-grow: 1; background: #ffffff; border-radius: 16px; padding: 30px; box-shadow: 0 5px 25px rgba(0,0,0,0.08); border: 1px solid rgba(3, 191, 203, 0.1); transition: all 0.3s ease;">
+                                <div style="display: flex; align-items: center; gap: 15px; margin-bottom: 15px;">
+                                    <div style="width: 50px; height: 50px; background: linear-gradient(135deg, #03BFCB15 0%, #0288D115 100%); border-radius: 12px; display: flex; align-items: center; justify-content: center;">
+                                        <i class="im-search" style="font-size: 24px; color: #03BFCB;"></i>
+                                    </div>
+                                    <h3 style="font-size: 24px; font-weight: 700; color: #1a1a1a; margin: 0;">Prospecção Rigorosa</h3>
+                                </div>
+                                <p style="font-size: 16px; line-height: 1.7; color: #555; margin: 0;">
+                                    Identificamos oportunidades exclusivas em leilões judiciais e extrajudiciais em todo o território nacional, submetendo-as a critérios rigorosos de viabilidade antes de recomendarmos aos nossos clientes.
+                                            </p>
+                                        </div>
+                                    </div>
+                        <div class="process-step-card" style="display: flex; gap: 30px; margin-bottom: 50px; position: relative;">
+                            <div class="step-number-wrapper" style="flex-shrink: 0; width: 120px; display: flex; justify-content: center; align-items: flex-start; padding-top: 5px;">
+                                <div class="step-number" style="width: 60px; height: 60px; background: linear-gradient(135deg, #03BFCB 0%, #0288D1 100%); border-radius: 50%; display: flex; align-items: center; justify-content: center; box-shadow: 0 8px 25px rgba(3, 191, 203, 0.3); position: relative; z-index: 2;">
+                                    <span style="font-size: 24px; font-weight: 800; color: #ffffff;">2</span>
+                                </div>
+                            </div>
+                            <div class="step-content" style="flex-grow: 1; background: #ffffff; border-radius: 16px; padding: 30px; box-shadow: 0 5px 25px rgba(0,0,0,0.08); border: 1px solid rgba(3, 191, 203, 0.1); transition: all 0.3s ease;">
+                                <div style="display: flex; align-items: center; gap: 15px; margin-bottom: 15px;">
+                                    <div style="width: 50px; height: 50px; background: linear-gradient(135deg, #03BFCB15 0%, #0288D115 100%); border-radius: 12px; display: flex; align-items: center; justify-content: center;">
+                                        <i class="im-file-check" style="font-size: 24px; color: #03BFCB;"></i>
+                                    </div>
+                                    <h3 style="font-size: 24px; font-weight: 700; color: #1a1a1a; margin: 0;">Due Diligence Abrangente</h3>
+                                </div>
+                                <p style="font-size: 16px; line-height: 1.7; color: #555; margin: 0;">
+                                    Realizamos avaliação jurídica, documental, mercadológica e operacional com o objetivo de mitigar contingências e garantir transparência em todas as etapas.
+                                            </p>
+                                        </div>
+                                    </div>
+                        <div class="process-step-card" style="display: flex; gap: 30px; margin-bottom: 50px; position: relative;">
+                            <div class="step-number-wrapper" style="flex-shrink: 0; width: 120px; display: flex; justify-content: center; align-items: flex-start; padding-top: 5px;">
+                                <div class="step-number" style="width: 60px; height: 60px; background: linear-gradient(135deg, #03BFCB 0%, #0288D1 100%); border-radius: 50%; display: flex; align-items: center; justify-content: center; box-shadow: 0 8px 25px rgba(3, 191, 203, 0.3); position: relative; z-index: 2;">
+                                    <span style="font-size: 24px; font-weight: 800; color: #ffffff;">3</span>
+                                </div>
+                            </div>
+                            <div class="step-content" style="flex-grow: 1; background: #ffffff; border-radius: 16px; padding: 30px; box-shadow: 0 5px 25px rgba(0,0,0,0.08); border: 1px solid rgba(3, 191, 203, 0.1); transition: all 0.3s ease;">
+                                <div style="display: flex; align-items: center; gap: 15px; margin-bottom: 15px;">
+                                    <div style="width: 50px; height: 50px; background: linear-gradient(135deg, #03BFCB15 0%, #0288D115 100%); border-radius: 12px; display: flex; align-items: center; justify-content: center;">
+                                        <i class="im-hammer" style="font-size: 24px; color: #03BFCB;"></i>
+                                    </div>
+                                    <h3 style="font-size: 24px; font-weight: 700; color: #1a1a1a; margin: 0;">Estruturação e Aquisição</h3>
+                                </div>
+                                <p style="font-size: 16px; line-height: 1.7; color: #555; margin: 0;">
+                                    Assumimos a condução de todo o processo de arrematação, negociação e regularização do imóvel, assegurando que cada operação se realize com eficiência e conformidade.
+                                            </p>
+                                        </div>
+                                    </div>
+                        <div class="process-step-card" style="display: flex; gap: 30px; margin-bottom: 0; position: relative;">
+                            <div class="step-number-wrapper" style="flex-shrink: 0; width: 120px; display: flex; justify-content: center; align-items: flex-start; padding-top: 5px;">
+                                <div class="step-number" style="width: 60px; height: 60px; background: linear-gradient(135deg, #03BFCB 0%, #0288D1 100%); border-radius: 50%; display: flex; align-items: center; justify-content: center; box-shadow: 0 8px 25px rgba(3, 191, 203, 0.3); position: relative; z-index: 2;">
+                                    <span style="font-size: 24px; font-weight: 800; color: #ffffff;">4</span>
+                                </div>
+                            </div>
+                            <div class="step-content" style="flex-grow: 1; background: #ffffff; border-radius: 16px; padding: 30px; box-shadow: 0 5px 25px rgba(0,0,0,0.08); border: 1px solid rgba(3, 191, 203, 0.1); transition: all 0.3s ease;">
+                                <div style="display: flex; align-items: center; gap: 15px; margin-bottom: 15px;">
+                                    <div style="width: 50px; height: 50px; background: linear-gradient(135deg, #03BFCB15 0%, #0288D115 100%); border-radius: 12px; display: flex; align-items: center; justify-content: center;">
+                                        <i class="im-bar-chart2" style="font-size: 24px; color: #03BFCB;"></i>
+                                    </div>
+                                    <h3 style="font-size: 24px; font-weight: 700; color: #1a1a1a; margin: 0;">Gestão Especializada e Monetização</h3>
+                                </div>
+                                <p style="font-size: 16px; line-height: 1.7; color: #555; margin: 0;">
+                                    Após a aquisição, implementamos estratégias de valorização, locação ou revenda conforme o cenário, monitorando resultados por meio de relatórios e métricas de desempenho.
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+        </section>
+        <section class="section-base section-color" style="background: linear-gradient(180deg, #f8f9fa 0%, #ffffff 100%); padding: 80px 0;">
+            <div class="container">
+                <div class="title" data-anima="fade-bottom" data-time="1000" style="text-align: center; margin-bottom: 50px;">
+                    <p style="font-size: 14px; color: #03BFCB; text-transform: uppercase; letter-spacing: 1px; font-weight: 700; margin-bottom: 10px;">Roleta de Ações</p>
+                    <h2 style="font-size: 42px; font-weight: 800; color: #1a1a1a; line-height: 1.2; margin-bottom: 20px;">Qual é o seu próximo passo?</h2>
+                    <p style="max-width: 700px; margin: 0 auto; font-size: 17px; color: #666; line-height: 1.7;">
+                        Escolha diretamente seu próximo passo e descubra como a Awake Brasil pode ajudar você a alcançar seus objetivos.
+                    </p>
+                    </div>
+                <div class="action-cards-grid" style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px; margin: 0;">
+                    <div class="action-card-modern" style="background: #ffffff; border-radius: 20px; padding: 40px; box-shadow: 0 10px 40px rgba(0,0,0,0.08); text-align: center; transition: all 0.4s ease; border: 1px solid rgba(3, 191, 203, 0.1); position: relative; overflow: hidden;">
+                        <div style="position: absolute; top: 0; right: 0; width: 100px; height: 100px; background: linear-gradient(135deg, rgba(3, 191, 203, 0.1) 0%, rgba(2, 136, 209, 0.1) 100%); border-radius: 0 20px 0 100px; z-index: 0;"></div>
+                        <div style="position: relative; z-index: 1;">
+                            <div style="width: 80px; height: 80px; background: linear-gradient(135deg, #03BFCB 0%, #0288D1 100%); border-radius: 20px; display: flex; align-items: center; justify-content: center; margin: 0 auto 25px; box-shadow: 0 10px 30px rgba(3, 191, 203, 0.3); transition: all 0.3s ease;">
+                                <i class="im-support" style="font-size: 40px; color: #ffffff;"></i>
+                            </div>
+                            <h2 style="font-size: 26px; font-weight: 700; color: #1a1a1a; margin-bottom: 15px;">Contato</h2>
+                            <p style="font-size: 16px; line-height: 1.7; color: #666; margin-bottom: 30px;">
+                                Deseja falar com nossa equipe? Clique e entre em contato conosco.
+                            </p>
+                            <a href="#contato" class="btn btn-sm" style="display: inline-flex; align-items: center; gap: 8px;">
+                                <span>Fale Conosco</span>
+                                <i class="im-arrow-right" style="font-size: 14px;"></i>
+                            </a>
+                                        </div>
+                                    </div>
+                    <div class="action-card-modern" style="background: #ffffff; border-radius: 20px; padding: 40px; box-shadow: 0 10px 40px rgba(0,0,0,0.08); text-align: center; transition: all 0.4s ease; border: 1px solid rgba(3, 191, 203, 0.1); position: relative; overflow: hidden;">
+                        <div style="position: absolute; top: 0; right: 0; width: 100px; height: 100px; background: linear-gradient(135deg, rgba(3, 191, 203, 0.1) 0%, rgba(2, 136, 209, 0.1) 100%); border-radius: 0 20px 0 100px; z-index: 0;"></div>
+                        <div style="position: relative; z-index: 1;">
+                            <div style="width: 80px; height: 80px; background: linear-gradient(135deg, #03BFCB 0%, #0288D1 100%); border-radius: 20px; display: flex; align-items: center; justify-content: center; margin: 0 auto 25px; box-shadow: 0 10px 30px rgba(3, 191, 203, 0.3); transition: all 0.3s ease;">
+                                <i class="im-business-man" style="font-size: 40px; color: #ffffff;"></i>
+                                </div>
+                            <h2 style="font-size: 26px; font-weight: 700; color: #1a1a1a; margin-bottom: 15px;">Seja Parceiro / Agente</h2>
+                            <p style="font-size: 16px; line-height: 1.7; color: #666; margin-bottom: 30px;">
+                                Junte-se à nossa rede de agentes credenciados e amplie seus negócios com respaldo institucional.
+                            </p>
+                            <a href="#agente-credenciado" class="btn btn-sm" style="display: inline-flex; align-items: center; gap: 8px;">
+                                <span>Seja Parceiro</span>
+                                <i class="im-arrow-right" style="font-size: 14px;"></i>
+                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+            </div>
+        </section>
+        <section class="section-base section-color" style="background: #ffffff; padding: 80px 0;">
+            <div class="container">
+                <div class="title" data-anima="fade-bottom" data-time="1000" style="text-align: center; margin-bottom: 60px;">
+                    <p style="font-size: 14px; color: #03BFCB; text-transform: uppercase; letter-spacing: 1px; font-weight: 700; margin-bottom: 10px;">Nossos Stakeholders</p>
+                    <h2 style="font-size: 42px; font-weight: 800; color: #1a1a1a; line-height: 1.2; margin-bottom: 0;">Para quem atuamos</h2>
+                        </div>
+                <div class="stakeholders-grid" style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px; margin-bottom: 60px;">
+                    <div class="stakeholder-card" style="background: linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%); border-radius: 20px; padding: 40px; box-shadow: 0 10px 40px rgba(0,0,0,0.08); text-align: center; transition: all 0.4s ease; border: 1px solid rgba(3, 191, 203, 0.1); position: relative; overflow: hidden;">
+                        <div style="position: absolute; top: -50px; right: -50px; width: 150px; height: 150px; background: radial-gradient(circle, rgba(3, 191, 203, 0.1) 0%, transparent 70%); border-radius: 50%; z-index: 0;"></div>
+                        <div style="position: relative; z-index: 1;">
+                            <div style="width: 90px; height: 90px; background: linear-gradient(135deg, #03BFCB 0%, #0288D1 100%); border-radius: 20px; display: flex; align-items: center; justify-content: center; margin: 0 auto 30px; box-shadow: 0 10px 30px rgba(3, 191, 203, 0.3); transition: all 0.3s ease;">
+                                <i class="im-business-man" style="font-size: 45px; color: #ffffff;"></i>
+                            </div>
+                            <h3 style="font-size: 24px; font-weight: 700; color: #1a1a1a; margin-bottom: 20px;">Investidores</h3>
+                            <p style="font-size: 16px; line-height: 1.7; color: #666; margin: 0;">
+                                Investidores individuais ou institucionais que buscam diversificar seu portfólio através de oportunidades imobiliárias estruturadas, com acompanhamento técnico-jurídico e gestão profissional.
+                                            </p>
+                                        </div>
+                                    </div>
+                    <div class="stakeholder-card" style="background: linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%); border-radius: 20px; padding: 40px; box-shadow: 0 10px 40px rgba(0,0,0,0.08); text-align: center; transition: all 0.4s ease; border: 1px solid rgba(3, 191, 203, 0.1); position: relative; overflow: hidden;">
+                        <div style="position: absolute; top: -50px; right: -50px; width: 150px; height: 150px; background: radial-gradient(circle, rgba(3, 191, 203, 0.1) 0%, transparent 70%); border-radius: 50%; z-index: 0;"></div>
+                        <div style="position: relative; z-index: 1;">
+                            <div style="width: 90px; height: 90px; background: linear-gradient(135deg, #03BFCB 0%, #0288D1 100%); border-radius: 20px; display: flex; align-items: center; justify-content: center; margin: 0 auto 30px; box-shadow: 0 10px 30px rgba(3, 191, 203, 0.3); transition: all 0.3s ease;">
+                                <i class="im-support" style="font-size: 45px; color: #ffffff;"></i>
+                                </div>
+                            <h3 style="font-size: 24px; font-weight: 700; color: #1a1a1a; margin-bottom: 20px;">Empresas Parceiras</h3>
+                            <p style="font-size: 16px; line-height: 1.7; color: #666; margin: 0;">
+                                Empresas parceiras e agentes credenciados que desejam participar de operações bem delineadas, contar com suporte institucional e ampliar sua atuação no mercado de leilões e gestão de ativos.
+                            </p>
+                            </div>
+                        </div>
+                    <div class="stakeholder-card" style="background: linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%); border-radius: 20px; padding: 40px; box-shadow: 0 10px 40px rgba(0,0,0,0.08); text-align: center; transition: all 0.4s ease; border: 1px solid rgba(3, 191, 203, 0.1); position: relative; overflow: hidden;">
+                        <div style="position: absolute; top: -50px; right: -50px; width: 150px; height: 150px; background: radial-gradient(circle, rgba(3, 191, 203, 0.1) 0%, transparent 70%); border-radius: 50%; z-index: 0;"></div>
+                        <div style="position: relative; z-index: 1;">
+                            <div style="width: 90px; height: 90px; background: linear-gradient(135deg, #03BFCB 0%, #0288D1 100%); border-radius: 20px; display: flex; align-items: center; justify-content: center; margin: 0 auto 30px; box-shadow: 0 10px 30px rgba(3, 191, 203, 0.3); transition: all 0.3s ease;">
+                                <i class="im-bar-chart2" style="font-size: 45px; color: #ffffff;"></i>
+                    </div>
+                            <h3 style="font-size: 24px; font-weight: 700; color: #1a1a1a; margin-bottom: 20px;">Fundos de Investimento</h3>
+                            <p style="font-size: 16px; line-height: 1.7; color: #666; margin: 0;">
+                                Fundos de investimento e gestores de patrimônio que procuram operar em escala, com transparência, governança robusta e operação nacional.
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                <div class="text-center" style="margin-top: 60px; padding: 50px; background: linear-gradient(135deg, rgba(3, 191, 203, 0.05) 0%, rgba(2, 136, 209, 0.05) 100%); border-radius: 20px; border: 1px solid rgba(3, 191, 203, 0.1);">
+                    <p style="font-size: 20px; font-weight: 600; color: #1a1a1a; margin-bottom: 35px; line-height: 1.6;">
+                        Está preparado para identificar e concretizar a próxima oportunidade de alto impacto em imóveis?
+                    </p>
+                    <div style="display: flex; justify-content: center; gap: 15px; flex-wrap: wrap;">
+                        <a href="#oportunidades" class="btn btn-sm" style="display: inline-flex; align-items: center; gap: 8px;">
+                            <span>Ver Oportunidades</span>
+                            <i class="im-arrow-right" style="font-size: 14px;"></i>
+                        </a>
+                        <a href="#agente-credenciado" class="btn btn-sm" style="display: inline-flex; align-items: center; gap: 8px;">
+                            <span>Seja Parceiro / Agente</span>
+                            <i class="im-arrow-right" style="font-size: 14px;"></i>
+                        </a>
+                        <a href="#contato" class="btn btn-border btn-sm" style="display: inline-flex; align-items: center; gap: 8px;">
+                            <span>Fale Conosco</span>
+                            <i class="im-arrow-right" style="font-size: 14px;"></i>
+                        </a>
+                                        </div>
+                                    </div>
+                                </div>
+        </section>
+        <section id="sobre" class="section-base section-color" style="background: linear-gradient(180deg, #ffffff 0%, #f8f9fa 100%); padding: 80px 0;">
+            <div class="container">
+                <div class="title" data-anima="fade-bottom" data-time="1000" style="text-align: center; margin-bottom: 60px;">
+                    <p style="font-size: 14px; color: #03BFCB; text-transform: uppercase; letter-spacing: 1px; font-weight: 700; margin-bottom: 10px;">Sobre a Awake Brasil</p>
+                    <h2 style="font-size: 42px; font-weight: 800; color: #1a1a1a; line-height: 1.2; margin-bottom: 0;">Nossa Trajetória</h2>
+                </div>
+                <div class="row align-items-center" data-anima="fade-bottom" data-time="1000" style="margin-bottom: 80px;">
+                    <div class="col-lg-6">
+                        <div style="padding-right: 30px;">
+                            <p style="font-size: 17px; line-height: 1.8; color: #444; margin-bottom: 25px;">
+                                Desde a sua constituição em <strong style="color: #03BFCB;">2010</strong>, a Awake Brasil vem se consolidando como uma referência no segmento de investimentos em imóveis provenientes de leilões judiciais e extrajudiciais. Ao longo desse período, a empresa ampliou sua atuação desde a simples intermediação até o ciclo completo de aquisição, regularização, estruturação e administração patrimonial.
+                            </p>
+                            <p style="font-size: 17px; line-height: 1.8; color: #444; margin-bottom: 0;">
+                                Com sede em <strong>Curitiba (PR)</strong> e filiais em <strong>São Paulo (SP)</strong> e <strong>Florianópolis (SC)</strong>, a Awake Brasil conta com presença nacional, o que permite escalar operações e aproveitar oportunidades em diversas regiões.
+                                            </p>
+                                        </div>
+                                    </div>
+                    <div class="col-lg-6">
+                        <div style="border-radius: 20px; overflow: hidden; box-shadow: 0 15px 50px rgba(0,0,0,0.15);">
+                            <img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?w=800&h=600&fit=crop&q=90" alt="Escritório Awake Brasil" style="width: 100%; height: auto; display: block; transition: transform 0.5s ease;" />
+                                </div>
+                    </div>
+                </div>
+                <div class="row" data-anima="fade-bottom" data-time="1000">
+                    <div class="col-lg-4">
+                        <div class="mission-vision-card" style="background: #ffffff; border-radius: 20px; padding: 40px; box-shadow: 0 10px 40px rgba(0,0,0,0.08); text-align: center; transition: all 0.4s ease; border: 1px solid rgba(3, 191, 203, 0.1); height: 100%; position: relative; overflow: hidden;">
+                            <div style="position: absolute; top: -30px; right: -30px; width: 100px; height: 100px; background: radial-gradient(circle, rgba(3, 191, 203, 0.1) 0%, transparent 70%); border-radius: 50%; z-index: 0;"></div>
+                            <div style="position: relative; z-index: 1;">
+                                <div style="width: 80px; height: 80px; background: linear-gradient(135deg, #03BFCB 0%, #0288D1 100%); border-radius: 20px; display: flex; align-items: center; justify-content: center; margin: 0 auto 25px; box-shadow: 0 10px 30px rgba(3, 191, 203, 0.3); transition: all 0.3s ease;">
+                                    <i class="im-target" style="font-size: 40px; color: #ffffff;"></i>
+                                </div>
+                                <h2 style="font-size: 26px; font-weight: 700; color: #1a1a1a; margin-bottom: 20px;">Missão</h2>
+                                <p style="font-size: 16px; line-height: 1.7; color: #666; margin: 0;">
+                                    Oferecer aos nossos clientes, parceiros e agentes credenciados soluções completas, seguras e personalizadas no universo de imóveis de leilão — garantindo governança, transparência e retorno potencial.
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                    <div class="col-lg-4">
+                        <div class="mission-vision-card" style="background: #ffffff; border-radius: 20px; padding: 40px; box-shadow: 0 10px 40px rgba(0,0,0,0.08); text-align: center; transition: all 0.4s ease; border: 1px solid rgba(3, 191, 203, 0.1); height: 100%; position: relative; overflow: hidden;">
+                            <div style="position: absolute; top: -30px; right: -30px; width: 100px; height: 100px; background: radial-gradient(circle, rgba(3, 191, 203, 0.1) 0%, transparent 70%); border-radius: 50%; z-index: 0;"></div>
+                            <div style="position: relative; z-index: 1;">
+                                <div style="width: 80px; height: 80px; background: linear-gradient(135deg, #03BFCB 0%, #0288D1 100%); border-radius: 20px; display: flex; align-items: center; justify-content: center; margin: 0 auto 25px; box-shadow: 0 10px 30px rgba(3, 191, 203, 0.3); transition: all 0.3s ease;">
+                                    <i class="im-eye" style="font-size: 40px; color: #ffffff;"></i>
+                            </div>
+                                <h2 style="font-size: 26px; font-weight: 700; color: #1a1a1a; margin-bottom: 20px;">Visão</h2>
+                                <p style="font-size: 16px; line-height: 1.7; color: #666; margin: 0;">
+                                    Ser reconhecida nacionalmente como a empresa de maior credibilidade e eficiência no segmento de investimento em leilões, gestão de ativos e administração imobiliária.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4">
+                        <div class="mission-vision-card" style="background: #ffffff; border-radius: 20px; padding: 40px; box-shadow: 0 10px 40px rgba(0,0,0,0.08); text-align: center; transition: all 0.4s ease; border: 1px solid rgba(3, 191, 203, 0.1); height: 100%; position: relative; overflow: hidden;">
+                            <div style="position: absolute; top: -30px; right: -30px; width: 100px; height: 100px; background: radial-gradient(circle, rgba(3, 191, 203, 0.1) 0%, transparent 70%); border-radius: 50%; z-index: 0;"></div>
+                            <div style="position: relative; z-index: 1;">
+                                <div style="width: 80px; height: 80px; background: linear-gradient(135deg, #03BFCB 0%, #0288D1 100%); border-radius: 20px; display: flex; align-items: center; justify-content: center; margin: 0 auto 25px; box-shadow: 0 10px 30px rgba(3, 191, 203, 0.3); transition: all 0.3s ease;">
+                                    <i class="im-heart" style="font-size: 40px; color: #ffffff;"></i>
+                                </div>
+                                <h2 style="font-size: 26px; font-weight: 700; color: #1a1a1a; margin-bottom: 20px;">Valores</h2>
+                                <ul class="values-list" style="text-align: left; margin: 0; padding: 0; list-style: none;">
+                                    <li style="display: flex; align-items: center; gap: 12px; margin-bottom: 15px; font-size: 15px; color: #555;">
+                                        <div style="width: 24px; height: 24px; background: linear-gradient(135deg, #03BFCB15 0%, #0288D115 100%); border-radius: 6px; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+                                            <i class="im-check" style="font-size: 14px; color: #03BFCB;"></i>
+                                        </div>
+                                        <span>Transparência e integridade</span>
+                                    </li>
+                                    <li style="display: flex; align-items: center; gap: 12px; margin-bottom: 15px; font-size: 15px; color: #555;">
+                                        <div style="width: 24px; height: 24px; background: linear-gradient(135deg, #03BFCB15 0%, #0288D115 100%); border-radius: 6px; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+                                            <i class="im-check" style="font-size: 14px; color: #03BFCB;"></i>
+                                        </div>
+                                        <span>Excelência técnica e operacional</span>
+                                    </li>
+                                    <li style="display: flex; align-items: center; gap: 12px; margin-bottom: 15px; font-size: 15px; color: #555;">
+                                        <div style="width: 24px; height: 24px; background: linear-gradient(135deg, #03BFCB15 0%, #0288D115 100%); border-radius: 6px; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+                                            <i class="im-check" style="font-size: 14px; color: #03BFCB;"></i>
+                                        </div>
+                                        <span>Relacionamento duradouro</span>
+                                    </li>
+                                    <li style="display: flex; align-items: center; gap: 12px; margin-bottom: 15px; font-size: 15px; color: #555;">
+                                        <div style="width: 24px; height: 24px; background: linear-gradient(135deg, #03BFCB15 0%, #0288D115 100%); border-radius: 6px; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+                                            <i class="im-check" style="font-size: 14px; color: #03BFCB;"></i>
+                                        </div>
+                                        <span>Rigor jurídico-documental</span>
+                                    </li>
+                                    <li style="display: flex; align-items: center; gap: 12px; margin-bottom: 0; font-size: 15px; color: #555;">
+                                        <div style="width: 24px; height: 24px; background: linear-gradient(135deg, #03BFCB15 0%, #0288D115 100%); border-radius: 6px; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+                                            <i class="im-check" style="font-size: 14px; color: #03BFCB;"></i>
+                                        </div>
+                                        <span>Agilidade com foco em resultado</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="clientes-parceiros" class="section-base section-color" style="background: linear-gradient(180deg, #f8f9fa 0%, #ffffff 100%); padding: 80px 0;">
+            <div class="container">
+                <div class="title" data-anima="fade-bottom" data-time="1000" style="text-align: center; margin-bottom: 50px;">
+                    <p style="font-size: 14px; color: #03BFCB; text-transform: uppercase; letter-spacing: 1px; font-weight: 700; margin-bottom: 10px;">Clientes & Parceiros</p>
+                    <h2 style="font-size: 42px; font-weight: 800; color: #1a1a1a; line-height: 1.2; margin-bottom: 20px;">Parceiros estratégicos e clientes de confiança</h2>
+                    <p style="max-width: 800px; margin: 0 auto; font-size: 17px; color: #666; line-height: 1.7;">
+                        Na Awake Brasil, construímos alianças duradouras com investidores, agentes credenciados e instituições parceiras, pautadas por excelência, governança e transparência.
+                    </p>
+                </div>
+                <div class="row" data-anima="fade-bottom" data-time="1000" style="margin-bottom: 60px;">
+                    <div class="col-lg-12">
+                        <div class="title" style="text-align: center; margin-bottom: 40px;">
+                            <h3 style="font-size: 32px; font-weight: 700; color: #1a1a1a;">Perfil dos Clientes & Parceiros</h3>
+                        </div>
+                        <div class="stakeholders-grid" style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px;">
+                            <div class="stakeholder-card" style="background: #ffffff; border-radius: 20px; padding: 35px; box-shadow: 0 10px 40px rgba(0,0,0,0.08); text-align: center; transition: all 0.4s ease; border: 1px solid rgba(3, 191, 203, 0.1); position: relative; overflow: hidden;">
+                                <div style="position: absolute; top: -30px; right: -30px; width: 100px; height: 100px; background: radial-gradient(circle, rgba(3, 191, 203, 0.1) 0%, transparent 70%); border-radius: 50%; z-index: 0;"></div>
+                                <div style="position: relative; z-index: 1;">
+                                    <div style="width: 80px; height: 80px; background: linear-gradient(135deg, #03BFCB 0%, #0288D1 100%); border-radius: 20px; display: flex; align-items: center; justify-content: center; margin: 0 auto 25px; box-shadow: 0 10px 30px rgba(3, 191, 203, 0.3); transition: all 0.3s ease;">
+                                        <i class="im-business-man" style="font-size: 40px; color: #ffffff;"></i>
+                                    </div>
+                                    <h3 style="font-size: 22px; font-weight: 700; color: #1a1a1a; margin-bottom: 15px;">Investidores</h3>
+                                    <p style="font-size: 15px; line-height: 1.7; color: #666; margin: 0;">
+                                        Investidores individuais ou institucionais que buscam diversificar portfólio com ativos provenientes de leilões, sob gestão especializada e com suporte técnico-jurídico.
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="stakeholder-card" style="background: #ffffff; border-radius: 20px; padding: 35px; box-shadow: 0 10px 40px rgba(0,0,0,0.08); text-align: center; transition: all 0.4s ease; border: 1px solid rgba(3, 191, 203, 0.1); position: relative; overflow: hidden;">
+                                <div style="position: absolute; top: -30px; right: -30px; width: 100px; height: 100px; background: radial-gradient(circle, rgba(3, 191, 203, 0.1) 0%, transparent 70%); border-radius: 50%; z-index: 0;"></div>
+                                <div style="position: relative; z-index: 1;">
+                                    <div style="width: 80px; height: 80px; background: linear-gradient(135deg, #03BFCB 0%, #0288D1 100%); border-radius: 20px; display: flex; align-items: center; justify-content: center; margin: 0 auto 25px; box-shadow: 0 10px 30px rgba(3, 191, 203, 0.3); transition: all 0.3s ease;">
+                                        <i class="im-support" style="font-size: 40px; color: #ffffff;"></i>
+                                    </div>
+                                    <h3 style="font-size: 22px; font-weight: 700; color: #1a1a1a; margin-bottom: 15px;">Empresas Parceiras</h3>
+                                    <p style="font-size: 15px; line-height: 1.7; color: #666; margin: 0;">
+                                        Empresas parceiras e agentes credenciados que desejam integrar nossa rede, representar a Awake Brasil em suas regiões e ter acesso a oportunidades exclusivas.
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="stakeholder-card" style="background: #ffffff; border-radius: 20px; padding: 35px; box-shadow: 0 10px 40px rgba(0,0,0,0.08); text-align: center; transition: all 0.4s ease; border: 1px solid rgba(3, 191, 203, 0.1); position: relative; overflow: hidden;">
+                                <div style="position: absolute; top: -30px; right: -30px; width: 100px; height: 100px; background: radial-gradient(circle, rgba(3, 191, 203, 0.1) 0%, transparent 70%); border-radius: 50%; z-index: 0;"></div>
+                                <div style="position: relative; z-index: 1;">
+                                    <div style="width: 80px; height: 80px; background: linear-gradient(135deg, #03BFCB 0%, #0288D1 100%); border-radius: 20px; display: flex; align-items: center; justify-content: center; margin: 0 auto 25px; box-shadow: 0 10px 30px rgba(3, 191, 203, 0.3); transition: all 0.3s ease;">
+                                        <i class="im-bar-chart2" style="font-size: 40px; color: #ffffff;"></i>
+                                    </div>
+                                    <h3 style="font-size: 22px; font-weight: 700; color: #1a1a1a; margin-bottom: 15px;">Fundos de Investimento</h3>
+                                    <p style="font-size: 15px; line-height: 1.7; color: #666; margin: 0;">
+                                        Fundos de investimento e gestores de patrimônio que atuam em escala, com governança, transparência e necessidade de operações padronizadas, auditáveis e eficientes.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="row" data-anima="fade-bottom" data-time="1000" style="margin-bottom: 60px;">
+                    <div class="col-lg-12">
+                        <div class="title" style="text-align: center; margin-bottom: 40px;">
+                            <h3 style="font-size: 32px; font-weight: 700; color: #1a1a1a;">Benefícios da Parceria</h3>
+                        </div>
+                        <div class="benefits-grid" style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 25px;">
+                            <div class="benefit-card" style="background: #ffffff; border-radius: 16px; padding: 30px; box-shadow: 0 5px 25px rgba(0,0,0,0.08); transition: all 0.3s ease; border: 1px solid rgba(3, 191, 203, 0.1);">
+                                <div style="display: flex; align-items: start; gap: 20px;">
+                                    <div style="width: 60px; height: 60px; background: linear-gradient(135deg, #03BFCB 0%, #0288D1 100%); border-radius: 12px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; box-shadow: 0 5px 15px rgba(3, 191, 203, 0.25); transition: all 0.3s ease;">
+                                        <i class="im-coins" style="font-size: 28px; color: #ffffff;"></i>
+                                    </div>
+                                    <div>
+                                        <h3 style="font-size: 20px; font-weight: 700; color: #1a1a1a; margin-bottom: 10px;">Oportunidades Exclusivas</h3>
+                                        <p style="font-size: 15px; line-height: 1.6; color: #666; margin: 0;">Oportunidades de investimento previamente analisadas</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="benefit-card" style="background: #ffffff; border-radius: 16px; padding: 30px; box-shadow: 0 5px 25px rgba(0,0,0,0.08); transition: all 0.3s ease; border: 1px solid rgba(3, 191, 203, 0.1);">
+                                <div style="display: flex; align-items: start; gap: 20px;">
+                                    <div style="width: 60px; height: 60px; background: linear-gradient(135deg, #03BFCB 0%, #0288D1 100%); border-radius: 12px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; box-shadow: 0 5px 15px rgba(3, 191, 203, 0.25); transition: all 0.3s ease;">
+                                        <i class="im-security-camera" style="font-size: 28px; color: #ffffff;"></i>
+                                    </div>
+                                    <div>
+                                        <h3 style="font-size: 20px; font-weight: 700; color: #1a1a1a; margin-bottom: 10px;">Suporte Técnico-Jurídico</h3>
+                                        <p style="font-size: 15px; line-height: 1.6; color: #666; margin: 0;">Suporte completo em todas as fases da aquisição</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="benefit-card" style="background: #ffffff; border-radius: 16px; padding: 30px; box-shadow: 0 5px 25px rgba(0,0,0,0.08); transition: all 0.3s ease; border: 1px solid rgba(3, 191, 203, 0.1);">
+                                <div style="display: flex; align-items: start; gap: 20px;">
+                                    <div style="width: 60px; height: 60px; background: linear-gradient(135deg, #03BFCB 0%, #0288D1 100%); border-radius: 12px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; box-shadow: 0 5px 15px rgba(3, 191, 203, 0.25); transition: all 0.3s ease;">
+                                        <i class="im-globe" style="font-size: 28px; color: #ffffff;"></i>
+                                    </div>
+                                    <div>
+                                        <h3 style="font-size: 20px; font-weight: 700; color: #1a1a1a; margin-bottom: 10px;">Rede Nacional</h3>
+                                        <p style="font-size: 15px; line-height: 1.6; color: #666; margin: 0;">Rede nacional de atuação que amplia o alcance</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="benefit-card" style="background: #ffffff; border-radius: 16px; padding: 30px; box-shadow: 0 5px 25px rgba(0,0,0,0.08); transition: all 0.3s ease; border: 1px solid rgba(3, 191, 203, 0.1);">
+                                <div style="display: flex; align-items: start; gap: 20px;">
+                                    <div style="width: 60px; height: 60px; background: linear-gradient(135deg, #03BFCB 0%, #0288D1 100%); border-radius: 12px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; box-shadow: 0 5px 15px rgba(3, 191, 203, 0.25); transition: all 0.3s ease;">
+                                        <i class="im-bar-chart2" style="font-size: 28px; color: #ffffff;"></i>
+                                    </div>
+                                    <div>
+                                        <h3 style="font-size: 20px; font-weight: 700; color: #1a1a1a; margin-bottom: 10px;">Relatórios Periódicos</h3>
+                                        <p style="font-size: 15px; line-height: 1.6; color: #666; margin: 0;">Transparência e compliance em todas as operações</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="benefit-card" style="background: #ffffff; border-radius: 16px; padding: 30px; box-shadow: 0 5px 25px rgba(0,0,0,0.08); transition: all 0.3s ease; border: 1px solid rgba(3, 191, 203, 0.1);">
+                                <div style="display: flex; align-items: start; gap: 20px;">
+                                    <div style="width: 60px; height: 60px; background: linear-gradient(135deg, #03BFCB 0%, #0288D1 100%); border-radius: 12px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; box-shadow: 0 5px 15px rgba(3, 191, 203, 0.25); transition: all 0.3s ease;">
+                                        <i class="im-support" style="font-size: 28px; color: #ffffff;"></i>
+                                    </div>
+                                    <div>
+                                        <h3 style="font-size: 20px; font-weight: 700; color: #1a1a1a; margin-bottom: 10px;">Programa de Agente</h3>
+                                        <p style="font-size: 15px; line-height: 1.6; color: #666; margin: 0;">Capacitação, material de apoio e participação ativa</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="row" data-anima="fade-bottom" data-time="1000" style="margin-bottom: 60px;">
+                    <div class="col-lg-12">
+                        <div class="title" style="text-align: center; margin-bottom: 40px;">
+                            <h3 style="font-size: 32px; font-weight: 700; color: #1a1a1a;">Depoimentos</h3>
+                        </div>
+                        <div class="testimonials-grid" style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 30px;">
+                            <div class="testimonial-card" style="background: #ffffff; border-radius: 20px; padding: 40px; box-shadow: 0 10px 40px rgba(0,0,0,0.08); border: 1px solid rgba(3, 191, 203, 0.1); transition: all 0.3s ease; position: relative;">
+                                <div style="position: absolute; top: 20px; right: 20px; width: 60px; height: 60px; background: linear-gradient(135deg, rgba(3, 191, 203, 0.1) 0%, rgba(2, 136, 209, 0.1) 100%); border-radius: 50%; display: flex; align-items: center; justify-content: center;">
+                                    <i class="im-quote" style="font-size: 28px; color: #03BFCB; opacity: 0.3;"></i>
+                                </div>
+                                <p style="font-size: 17px; line-height: 1.8; color: #444; margin-bottom: 30px; font-style: italic; position: relative; z-index: 1;">
+                                    "É genuíno o apoio, a atenção e o nível de comprometimento da Awake Brasil. Com profissionais engajados e competentes, os desafios são superados com maestria e as entregas com acabativa impecável."
+                                </p>
+                                <div style="display: flex; align-items: center; gap: 20px;">
+                                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&h=100&fit=crop&q=90" alt="André Alvarenga" style="width: 70px; height: 70px; border-radius: 50%; object-fit: cover; border: 3px solid #03BFCB; box-shadow: 0 5px 15px rgba(3, 191, 203, 0.2);" />
+                                    <div>
+                                        <div style="font-size: 18px; font-weight: 700; color: #1a1a1a; margin-bottom: 5px;">André Alvarenga</div>
+                                        <div style="font-size: 14px; color: #666;">Gerente de Facilities, Banco Sofisa S.A., São Paulo/SP</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="testimonial-card" style="background: #ffffff; border-radius: 20px; padding: 40px; box-shadow: 0 10px 40px rgba(0,0,0,0.08); border: 1px solid rgba(3, 191, 203, 0.1); transition: all 0.3s ease; position: relative;">
+                                <div style="position: absolute; top: 20px; right: 20px; width: 60px; height: 60px; background: linear-gradient(135deg, rgba(3, 191, 203, 0.1) 0%, rgba(2, 136, 209, 0.1) 100%); border-radius: 50%; display: flex; align-items: center; justify-content: center;">
+                                    <i class="im-quote" style="font-size: 28px; color: #03BFCB; opacity: 0.3;"></i>
+                                </div>
+                                <p style="font-size: 17px; line-height: 1.8; color: #444; margin-bottom: 30px; font-style: italic; position: relative; z-index: 1;">
+                                    "A assessoria de ponta da Awake Brasil permitiu que concluíssemos negócios com êxito absoluto. Pelo excelente atendimento, recomendo."
+                                </p>
+                                <div style="display: flex; align-items: center; gap: 20px;">
+                                    <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&h=100&fit=crop&q=90" alt="Dr. Oliveira" style="width: 70px; height: 70px; border-radius: 50%; object-fit: cover; border: 3px solid #03BFCB; box-shadow: 0 5px 15px rgba(3, 191, 203, 0.2);" />
+                                    <div>
+                                        <div style="font-size: 18px; font-weight: 700; color: #1a1a1a; margin-bottom: 5px;">Dr. Oliveira</div>
+                                        <div style="font-size: 14px; color: #666;">Sócio-Proprietário do Grupo Oliveira, Barueri/SP</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="text-center" style="margin-top: 60px;">
+                    <a href="#agente-credenciado" class="btn btn-sm" style="margin: 0 10px 10px 10px;">Torne-se Parceiro / Agente</a>
+                    <a href="#contato" class="btn btn-border btn-sm" style="margin: 0 10px 10px 10px;">Fale Conosco</a>
+                </div>
+            </div>
+        </section>
+        <section id="oportunidades" class="section-base section-color" style="background: linear-gradient(180deg, #ffffff 0%, #f8f9fa 100%); padding: 80px 0;">
+            <div class="container">
+                <div class="title" data-anima="fade-bottom" data-time="1000" style="text-align: center; margin-bottom: 50px;">
+                    <p style="font-size: 14px; color: #03BFCB; text-transform: uppercase; letter-spacing: 1px; font-weight: 700; margin-bottom: 10px;">Imóveis em Leilões</p>
+                    <h2 style="font-size: 42px; font-weight: 800; color: #1a1a1a; line-height: 1.2; margin-bottom: 20px;">Oportunidades em Leilões</h2>
+                    <p style="max-width: 800px; margin: 0 auto; font-size: 17px; color: #666; line-height: 1.7;">
+                        Acesse imóveis criteriosamente selecionados por meio de leilões judiciais e extrajudiciais, com a segurança e a expertise da Awake Brasil.
+                    </p>
+                </div>
+                <div class="row" data-anima="fade-bottom" data-time="1000" style="margin-bottom: 60px;">
+                    <div class="col-lg-12">
+                        <div style="background: #ffffff; border-radius: 20px; padding: 40px; box-shadow: 0 10px 40px rgba(0,0,0,0.08); border: 1px solid rgba(3, 191, 203, 0.1);">
+                            <p style="font-size: 17px; line-height: 1.8; color: #444; margin: 0; text-align: center;">
+                                Na Awake Brasil, entendemos que os ativos provenientes de leilão representam uma parcela significativa de oportunidade no mercado imobiliário nacional. Porém, apenas oportunidades identificadas e estruturadas com rigor técnico e jurídico se traduzem em resultados consistentes. Por isso oferecemos um portal dedicado, que reúne os imóveis disponíveis e pré-avaliados para investidores, com o respaldo completo da nossa metodologia de atuação.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="row" data-anima="fade-bottom" data-time="1000" style="margin-bottom: 60px;">
+                    <div class="col-lg-6">
+                        <div style="background: #ffffff; border-radius: 20px; padding: 35px; box-shadow: 0 10px 40px rgba(0,0,0,0.08); border: 1px solid rgba(3, 191, 203, 0.1); height: 100%;">
+                            <div style="width: 60px; height: 60px; background: linear-gradient(135deg, #03BFCB 0%, #0288D1 100%); border-radius: 16px; display: flex; align-items: center; justify-content: center; margin-bottom: 25px; box-shadow: 0 10px 30px rgba(3, 191, 203, 0.3);">
+                                <i class="im-gears" style="font-size: 32px; color: #ffffff;"></i>
+                            </div>
+                            <h3 style="font-size: 26px; font-weight: 700; color: #1a1a1a; margin-bottom: 20px;">Como funciona o serviço de leilões</h3>
+                            <p style="font-size: 16px; line-height: 1.7; color: #666; margin: 0;">
+                                Conduzimos todo o ciclo de atuação: desde a identificação inicial do imóvel em leilão, passando por due diligence, arrematação e estruturação até a gestão e eventual monetização. A transparência e o acompanhamento contínuo são pilares em cada fase do processo.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div style="background: #ffffff; border-radius: 20px; padding: 35px; box-shadow: 0 10px 40px rgba(0,0,0,0.08); border: 1px solid rgba(3, 191, 203, 0.1); height: 100%;">
+                            <div style="width: 60px; height: 60px; background: linear-gradient(135deg, #03BFCB 0%, #0288D1 100%); border-radius: 16px; display: flex; align-items: center; justify-content: center; margin-bottom: 25px; box-shadow: 0 10px 30px rgba(3, 191, 203, 0.3);">
+                                <i class="im-star" style="font-size: 32px; color: #ffffff;"></i>
+                        </div>
+                            <h3 style="font-size: 26px; font-weight: 700; color: #1a1a1a; margin-bottom: 20px;">Por que investir por meio de leilões com a Awake Brasil</h3>
+                            <ul style="list-style: none; padding: 0; margin: 0;">
+                                <li style="display: flex; align-items: start; gap: 15px; margin-bottom: 15px; font-size: 16px; color: #555;">
+                                    <div style="width: 24px; height: 24px; background: linear-gradient(135deg, #03BFCB15 0%, #0288D115 100%); border-radius: 6px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; margin-top: 2px;">
+                                        <i class="im-check" style="font-size: 14px; color: #03BFCB;"></i>
+                                    </div>
+                                    <span>Acesso antecipado a ativos com perfil de retorno elevado</span>
+                                </li>
+                                <li style="display: flex; align-items: start; gap: 15px; margin-bottom: 15px; font-size: 16px; color: #555;">
+                                    <div style="width: 24px; height: 24px; background: linear-gradient(135deg, #03BFCB15 0%, #0288D115 100%); border-radius: 6px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; margin-top: 2px;">
+                                        <i class="im-check" style="font-size: 14px; color: #03BFCB;"></i>
+                                    </div>
+                                    <span>Avaliação jurídica e documental previamente realizada pela nossa equipe</span>
+                                </li>
+                                <li style="display: flex; align-items: start; gap: 15px; margin-bottom: 15px; font-size: 16px; color: #555;">
+                                    <div style="width: 24px; height: 24px; background: linear-gradient(135deg, #03BFCB15 0%, #0288D115 100%); border-radius: 6px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; margin-top: 2px;">
+                                        <i class="im-check" style="font-size: 14px; color: #03BFCB;"></i>
+                                    </div>
+                                    <span>Estrutura nacional que permite atuação em múltiplas localidades</span>
+                                </li>
+                                <li style="display: flex; align-items: start; gap: 15px; margin-bottom: 15px; font-size: 16px; color: #555;">
+                                    <div style="width: 24px; height: 24px; background: linear-gradient(135deg, #03BFCB15 0%, #0288D115 100%); border-radius: 6px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; margin-top: 2px;">
+                                        <i class="im-check" style="font-size: 14px; color: #03BFCB;"></i>
+                                    </div>
+                                    <span>Gestão especializada no pós-arrematação — com foco em valorização, locação ou revenda</span>
+                                </li>
+                                <li style="display: flex; align-items: start; gap: 15px; margin-bottom: 0; font-size: 16px; color: #555;">
+                                    <div style="width: 24px; height: 24px; background: linear-gradient(135deg, #03BFCB15 0%, #0288D115 100%); border-radius: 6px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; margin-top: 2px;">
+                                        <i class="im-check" style="font-size: 14px; color: #03BFCB;"></i>
+                                    </div>
+                                    <span>Relatórios e transparência para o investidor acompanhar cada etapa</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="row" data-anima="fade-bottom" data-time="1000" style="margin-bottom: 60px;">
+                    <div class="col-lg-12">
+                        <div class="title" style="text-align: center; margin-bottom: 50px;">
+                            <h3 style="font-size: 32px; font-weight: 700; color: #1a1a1a; text-align: center;">Processo Simplificado</h3>
+                        </div>
+                        <div class="process-steps-modern" style="position: relative; max-width: 1000px; margin: 0 auto; display: block;">
+                            <div class="process-line" style="position: absolute; left: 60px; top: 0; bottom: 0; width: 3px; background: linear-gradient(180deg, #03BFCB 0%, #0288D1 100%); z-index: 0; border-radius: 2px;"></div>
+                            <div class="process-steps-container" style="position: relative; z-index: 1;">
+                                <div class="process-step-card" style="display: flex; gap: 30px; margin-bottom: 50px; position: relative;">
+                                    <div class="step-number-wrapper" style="flex-shrink: 0; width: 120px; display: flex; justify-content: center; align-items: flex-start; padding-top: 5px;">
+                                        <div class="step-number" style="width: 60px; height: 60px; background: linear-gradient(135deg, #03BFCB 0%, #0288D1 100%); border-radius: 50%; display: flex; align-items: center; justify-content: center; box-shadow: 0 8px 25px rgba(3, 191, 203, 0.3); position: relative; z-index: 2;">
+                                            <span style="font-size: 24px; font-weight: 800; color: #ffffff;">1</span>
+                                        </div>
+                                    </div>
+                                    <div class="step-content" style="flex-grow: 1; background: #ffffff; border-radius: 16px; padding: 30px; box-shadow: 0 5px 25px rgba(0,0,0,0.08); border: 1px solid rgba(3, 191, 203, 0.1); transition: all 0.3s ease;">
+                                        <div style="display: flex; align-items: center; gap: 15px; margin-bottom: 15px;">
+                                            <div style="width: 50px; height: 50px; background: linear-gradient(135deg, #03BFCB15 0%, #0288D115 100%); border-radius: 12px; display: flex; align-items: center; justify-content: center;">
+                                                <i class="im-search" style="font-size: 24px; color: #03BFCB;"></i>
+                                            </div>
+                                            <h3 style="font-size: 24px; font-weight: 700; color: #1a1a1a; margin: 0;">Seleção de Lotes</h3>
+                                        </div>
+                                        <p style="font-size: 16px; line-height: 1.7; color: #555; margin: 0;">
+                                            Mapeamento contínuo de leilões judiciais e extrajudiciais.
+                                        </p>
+                                    </div>
+                                </div>
+                                <div class="process-step-card" style="display: flex; gap: 30px; margin-bottom: 50px; position: relative;">
+                                    <div class="step-number-wrapper" style="flex-shrink: 0; width: 120px; display: flex; justify-content: center; align-items: flex-start; padding-top: 5px;">
+                                        <div class="step-number" style="width: 60px; height: 60px; background: linear-gradient(135deg, #03BFCB 0%, #0288D1 100%); border-radius: 50%; display: flex; align-items: center; justify-content: center; box-shadow: 0 8px 25px rgba(3, 191, 203, 0.3); position: relative; z-index: 2;">
+                                            <span style="font-size: 24px; font-weight: 800; color: #ffffff;">2</span>
+                                        </div>
+                                    </div>
+                                    <div class="step-content" style="flex-grow: 1; background: #ffffff; border-radius: 16px; padding: 30px; box-shadow: 0 5px 25px rgba(0,0,0,0.08); border: 1px solid rgba(3, 191, 203, 0.1); transition: all 0.3s ease;">
+                                        <div style="display: flex; align-items: center; gap: 15px; margin-bottom: 15px;">
+                                            <div style="width: 50px; height: 50px; background: linear-gradient(135deg, #03BFCB15 0%, #0288D115 100%); border-radius: 12px; display: flex; align-items: center; justify-content: center;">
+                                                <i class="im-file-check" style="font-size: 24px; color: #03BFCB;"></i>
+                                            </div>
+                                            <h3 style="font-size: 24px; font-weight: 700; color: #1a1a1a; margin: 0;">Avaliação Técnica e Jurídica</h3>
+                                        </div>
+                                        <p style="font-size: 16px; line-height: 1.7; color: #555; margin: 0;">
+                                            Due diligence completa para mitigação de riscos.
+                                        </p>
+                                    </div>
+                                </div>
+                                <div class="process-step-card" style="display: flex; gap: 30px; margin-bottom: 50px; position: relative;">
+                                    <div class="step-number-wrapper" style="flex-shrink: 0; width: 120px; display: flex; justify-content: center; align-items: flex-start; padding-top: 5px;">
+                                        <div class="step-number" style="width: 60px; height: 60px; background: linear-gradient(135deg, #03BFCB 0%, #0288D1 100%); border-radius: 50%; display: flex; align-items: center; justify-content: center; box-shadow: 0 8px 25px rgba(3, 191, 203, 0.3); position: relative; z-index: 2;">
+                                            <span style="font-size: 24px; font-weight: 800; color: #ffffff;">3</span>
+                                        </div>
+                                    </div>
+                                    <div class="step-content" style="flex-grow: 1; background: #ffffff; border-radius: 16px; padding: 30px; box-shadow: 0 5px 25px rgba(0,0,0,0.08); border: 1px solid rgba(3, 191, 203, 0.1); transition: all 0.3s ease;">
+                                        <div style="display: flex; align-items: center; gap: 15px; margin-bottom: 15px;">
+                                            <div style="width: 50px; height: 50px; background: linear-gradient(135deg, #03BFCB15 0%, #0288D115 100%); border-radius: 12px; display: flex; align-items: center; justify-content: center;">
+                                                <i class="im-hammer" style="font-size: 24px; color: #03BFCB;"></i>
+                                            </div>
+                                            <h3 style="font-size: 24px; font-weight: 700; color: #1a1a1a; margin: 0;">Arrematação & Estruturação</h3>
+                                        </div>
+                                        <p style="font-size: 16px; line-height: 1.7; color: #555; margin: 0;">
+                                            Aquisição, regularização e implantação da estratégia.
+                                        </p>
+                                    </div>
+                                </div>
+                                <div class="process-step-card" style="display: flex; gap: 30px; margin-bottom: 50px; position: relative;">
+                                    <div class="step-number-wrapper" style="flex-shrink: 0; width: 120px; display: flex; justify-content: center; align-items: flex-start; padding-top: 5px;">
+                                        <div class="step-number" style="width: 60px; height: 60px; background: linear-gradient(135deg, #03BFCB 0%, #0288D1 100%); border-radius: 50%; display: flex; align-items: center; justify-content: center; box-shadow: 0 8px 25px rgba(3, 191, 203, 0.3); position: relative; z-index: 2;">
+                                            <span style="font-size: 24px; font-weight: 800; color: #ffffff;">4</span>
+                                        </div>
+                                    </div>
+                                    <div class="step-content" style="flex-grow: 1; background: #ffffff; border-radius: 16px; padding: 30px; box-shadow: 0 5px 25px rgba(0,0,0,0.08); border: 1px solid rgba(3, 191, 203, 0.1); transition: all 0.3s ease;">
+                                        <div style="display: flex; align-items: center; gap: 15px; margin-bottom: 15px;">
+                                            <div style="width: 50px; height: 50px; background: linear-gradient(135deg, #03BFCB15 0%, #0288D115 100%); border-radius: 12px; display: flex; align-items: center; justify-content: center;">
+                                                <i class="im-bar-chart2" style="font-size: 24px; color: #03BFCB;"></i>
+                                            </div>
+                                            <h3 style="font-size: 24px; font-weight: 700; color: #1a1a1a; margin: 0;">Gestão e Monetização</h3>
+                                        </div>
+                                        <p style="font-size: 16px; line-height: 1.7; color: #555; margin: 0;">
+                                            Implementação de locação, revenda ou valorização conforme o ativo.
+                                        </p>
+                                    </div>
+                                </div>
+                                <div class="process-step-card" style="display: flex; gap: 30px; margin-bottom: 0; position: relative;">
+                                    <div class="step-number-wrapper" style="flex-shrink: 0; width: 120px; display: flex; justify-content: center; align-items: flex-start; padding-top: 5px;">
+                                        <div class="step-number" style="width: 60px; height: 60px; background: linear-gradient(135deg, #03BFCB 0%, #0288D1 100%); border-radius: 50%; display: flex; align-items: center; justify-content: center; box-shadow: 0 8px 25px rgba(3, 191, 203, 0.3); position: relative; z-index: 2;">
+                                            <span style="font-size: 24px; font-weight: 800; color: #ffffff;">5</span>
+                                        </div>
+                                    </div>
+                                    <div class="step-content" style="flex-grow: 1; background: #ffffff; border-radius: 16px; padding: 30px; box-shadow: 0 5px 25px rgba(0,0,0,0.08); border: 1px solid rgba(3, 191, 203, 0.1); transition: all 0.3s ease;">
+                                        <div style="display: flex; align-items: center; gap: 15px; margin-bottom: 15px;">
+                                            <div style="width: 50px; height: 50px; background: linear-gradient(135deg, #03BFCB15 0%, #0288D115 100%); border-radius: 12px; display: flex; align-items: center; justify-content: center;">
+                                                <i class="im-mail" style="font-size: 24px; color: #03BFCB;"></i>
+                                            </div>
+                                            <h3 style="font-size: 24px; font-weight: 700; color: #1a1a1a; margin: 0;">Relatórios e Comunicação</h3>
+                                        </div>
+                                        <p style="font-size: 16px; line-height: 1.7; color: #555; margin: 0;">
+                                            Atualização periódica sobre desempenho, status e indicadores.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-lg-12">
+                        <div class="text-center" style="margin-top: 60px; padding: 50px; background: linear-gradient(135deg, rgba(3, 191, 203, 0.05) 0%, rgba(2, 136, 209, 0.05) 100%); border-radius: 20px; border: 1px solid rgba(3, 191, 203, 0.1); max-width: 900px; margin-left: auto; margin-right: auto;">
+                            <h3 style="font-size: 28px; font-weight: 700; color: #1a1a1a; margin-bottom: 20px; text-align: center;">Acesse o Portal de Oportunidades</h3>
+                            <p style="font-size: 18px; line-height: 1.7; color: #666; margin-bottom: 35px; max-width: 700px; margin-left: auto; margin-right: auto; text-align: center;">
+                                Clique no botão abaixo para acessar o portal exclusivo de imóveis disponíveis em leilão, com filtros, dados de mercado e relatórios pré-estruturados.
+                            </p>
+                            <div style="text-align: center;">
+                                <a href="#" class="btn btn-sm" target="_blank" style="display: inline-flex; align-items: center; gap: 8px;">
+                                    <span>Ver Oportunidades</span>
+                                    <i class="im-arrow-right" style="font-size: 14px;"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="agente-credenciado" class="section-base section-color" style="background: linear-gradient(180deg, #ffffff 0%, #f8f9fa 100%); padding: 80px 0;">
+            <div class="container">
+                <div class="title" data-anima="fade-bottom" data-time="1000" style="text-align: center; margin-bottom: 50px;">
+                    <p style="font-size: 14px; color: #03BFCB; text-transform: uppercase; letter-spacing: 1px; font-weight: 700; margin-bottom: 10px;">Agente Credenciado</p>
+                    <h2 style="font-size: 42px; font-weight: 800; color: #1a1a1a; line-height: 1.2; margin-bottom: 20px;">Torne-se Agente Credenciado Awake Brasil</h2>
+                    <p style="max-width: 800px; margin: 0 auto; font-size: 17px; color: #666; line-height: 1.7;">
+                        Integre-se à nossa rede de representantes autorizados e amplie suas oportunidades com respaldo institucional e expertise consolidada.
+                    </p>
+                </div>
+                <div class="row" data-anima="fade-bottom" data-time="1000">
+                    <div class="col-lg-6">
+                        <p>
+                            Na Awake Brasil, consideramos nossos agentes credenciados elementos fundamentais para a expansão e excelência de nossa atuação. 
+                            Essa rede seletiva conecta o alcance regional com a estrutura nacional, permitindo que profissionais ou empresas entreguem 
+                            serviços de alto nível aos clientes finais, com todo o suporte institucional da Awake Brasil.
+                        </p>
+                        <p>
+                            Como Agente Credenciado, você representa nossa marca, tem acesso exclusivo a oportunidades, treinamentos e processos personalizados 
+                            — e amplia suas receitas com credibilidade e eficiência.
+                                            </p>
+                    </div>
+                    <div class="col-lg-6">
+                        <img src="https://images.unsplash.com/photo-1556761175-5973dc0f32e7?w=600&h=400&fit=crop" alt="Agente Credenciado" style="border-radius: 10px; box-shadow: 0 10px 30px rgba(0,0,0,0.15);" />
+                </div>
+                                </div>
+                <hr class="space" />
+                <div class="row" data-anima="fade-bottom" data-time="1000">
+                    <div class="col-lg-6">
+                        <div class="title">
+                            <h3>O que significa ser Agente Credenciado</h3>
+                        </div>
+                        <p>
+                            Ser um agente credenciado da Awake Brasil implica representar a marca, identificar e captar oportunidades de investimento 
+                            em imóveis de leilão, prestar atendimento aos investidores ou clientes finais e colaborar com a cadeia de estruturação, 
+                            aquisição e gestão.
+                        </p>
+                        <ul class="icon-list icon-line" style="margin-top: 20px;">
+                            <li><i class="im-check"></i><span>Atuar como ponto de contato local para investidores ou clientes</span></li>
+                            <li><i class="im-check"></i><span>Garantir que os processos sejam conduzidos em conformidade com os padrões da Awake Brasil</span></li>
+                            <li><i class="im-check"></i><span>Integrar-se à rede de agentes e seguir os fluxos internos</span></li>
+                        </ul>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="title">
+                            <h3>Perfil Desejado & Requisitos</h3>
+                    </div>
+                        <p><strong>Perfil ideal:</strong></p>
+                        <p>
+                            Profissional autônomo ou empresa com atuação no mercado imobiliário ou de investimentos, com bom relacionamento comercial, 
+                            ética profissional e interesse em participar de operações estruturadas de destaque.
+                        </p>
+                        <p><strong>Requisitos mínimos:</strong></p>
+                        <ul class="icon-list icon-line">
+                            <li><i class="im-check"></i><span>Experiência comprovada no mercado de imóveis ou investimentos</span></li>
+                            <li><i class="im-check"></i><span>Estrutura de atendimento profissional (telefone, e-mail, equipe ou escritório)</span></li>
+                            <li><i class="im-check"></i><span>Comprometimento com os valores e processos da Awake Brasil</span></li>
+                            <li><i class="im-check"></i><span>Disponibilidade para participar de treinamentos, eventos e acompanhar relatórios</span></li>
+                        </ul>
+                                        </div>
+                                    </div>
+                <hr class="space" />
+                <div class="row" data-anima="fade-bottom" data-time="1000" style="margin-bottom: 60px;">
+                    <div class="col-lg-12">
+                        <div class="title" style="text-align: center; margin-bottom: 40px;">
+                            <h3 style="font-size: 32px; font-weight: 700; color: #1a1a1a;">Benefícios & Suporte Fornecidos</h3>
+                        </div>
+                        <div class="benefits-grid" style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 25px;">
+                            <div class="benefit-card" style="background: #ffffff; border-radius: 16px; padding: 30px; box-shadow: 0 5px 25px rgba(0,0,0,0.08); transition: all 0.3s ease; border: 1px solid rgba(3, 191, 203, 0.1);">
+                                <div style="display: flex; align-items: start; gap: 20px;">
+                                    <div style="width: 60px; height: 60px; background: linear-gradient(135deg, #03BFCB 0%, #0288D1 100%); border-radius: 12px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; box-shadow: 0 5px 15px rgba(3, 191, 203, 0.25); transition: all 0.3s ease;">
+                                        <i class="im-coins" style="font-size: 28px; color: #ffffff;"></i>
+                                    </div>
+                                    <div>
+                                        <h3 style="font-size: 20px; font-weight: 700; color: #1a1a1a; margin-bottom: 10px;">Oportunidades Privilegiadas</h3>
+                                        <p style="font-size: 15px; line-height: 1.6; color: #666; margin: 0;">Oportunidades de investimento em imóveis de leilão, previamente avaliadas e com a expertise da Awake Brasil.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="benefit-card" style="background: #ffffff; border-radius: 16px; padding: 30px; box-shadow: 0 5px 25px rgba(0,0,0,0.08); transition: all 0.3s ease; border: 1px solid rgba(3, 191, 203, 0.1);">
+                                <div style="display: flex; align-items: start; gap: 20px;">
+                                    <div style="width: 60px; height: 60px; background: linear-gradient(135deg, #03BFCB 0%, #0288D1 100%); border-radius: 12px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; box-shadow: 0 5px 15px rgba(3, 191, 203, 0.25); transition: all 0.3s ease;">
+                                        <i class="im-support" style="font-size: 28px; color: #ffffff;"></i>
+                                    </div>
+                                    <div>
+                                        <h3 style="font-size: 20px; font-weight: 700; color: #1a1a1a; margin-bottom: 10px;">Treinamentos Regulares</h3>
+                                        <p style="font-size: 15px; line-height: 1.6; color: #666; margin: 0;">Treinamentos regulares e materiais de apoio (manuais, webinars, templates de vendas e marketing).</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="benefit-card" style="background: #ffffff; border-radius: 16px; padding: 30px; box-shadow: 0 5px 25px rgba(0,0,0,0.08); transition: all 0.3s ease; border: 1px solid rgba(3, 191, 203, 0.1);">
+                                <div style="display: flex; align-items: start; gap: 20px;">
+                                    <div style="width: 60px; height: 60px; background: linear-gradient(135deg, #03BFCB 0%, #0288D1 100%); border-radius: 12px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; box-shadow: 0 5px 15px rgba(3, 191, 203, 0.25); transition: all 0.3s ease;">
+                                        <i class="im-bar-chart2" style="font-size: 28px; color: #ffffff;"></i>
+                                    </div>
+                                    <div>
+                                        <h3 style="font-size: 20px; font-weight: 700; color: #1a1a1a; margin-bottom: 10px;">Acesso a Relatórios</h3>
+                                        <p style="font-size: 15px; line-height: 1.6; color: #666; margin: 0;">Acesso a relatórios, indicadores e comunicações internas que possibilitam atuação informada e ágil.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="benefit-card" style="background: #ffffff; border-radius: 16px; padding: 30px; box-shadow: 0 5px 25px rgba(0,0,0,0.08); transition: all 0.3s ease; border: 1px solid rgba(3, 191, 203, 0.1);">
+                                <div style="display: flex; align-items: start; gap: 20px;">
+                                    <div style="width: 60px; height: 60px; background: linear-gradient(135deg, #03BFCB 0%, #0288D1 100%); border-radius: 12px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; box-shadow: 0 5px 15px rgba(3, 191, 203, 0.25); transition: all 0.3s ease;">
+                                        <i class="im-security-camera" style="font-size: 28px; color: #ffffff;"></i>
+                                    </div>
+                                    <div>
+                                        <h3 style="font-size: 20px; font-weight: 700; color: #1a1a1a; margin-bottom: 10px;">Suporte Jurídico</h3>
+                                        <p style="font-size: 15px; line-height: 1.6; color: #666; margin: 0;">Suporte jurídico e operacional da matriz, para agilizar aquisições, regularizações e monetização dos ativos.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="benefit-card" style="background: #ffffff; border-radius: 16px; padding: 30px; box-shadow: 0 5px 25px rgba(0,0,0,0.08); transition: all 0.3s ease; border: 1px solid rgba(3, 191, 203, 0.1);">
+                                <div style="display: flex; align-items: start; gap: 20px;">
+                                    <div style="width: 60px; height: 60px; background: linear-gradient(135deg, #03BFCB 0%, #0288D1 100%); border-radius: 12px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; box-shadow: 0 5px 15px rgba(3, 191, 203, 0.25); transition: all 0.3s ease;">
+                                        <i class="im-business-man" style="font-size: 28px; color: #ffffff;"></i>
+                                    </div>
+                                    <div>
+                                        <h3 style="font-size: 20px; font-weight: 700; color: #1a1a1a; margin-bottom: 10px;">Visibilidade e Branding</h3>
+                                        <p style="font-size: 15px; line-height: 1.6; color: #666; margin: 0;">Visibilidade e branding associada à Awake Brasil, marca sólida no mercado.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="row" data-anima="fade-bottom" data-time="1000" style="margin-bottom: 60px;">
+                    <div class="col-lg-12">
+                        <div class="title" style="text-align: center; margin-bottom: 50px;">
+                            <h3 style="font-size: 32px; font-weight: 700; color: #1a1a1a; text-align: center;">Processo de Credenciamento</h3>
+                        </div>
+                        <div class="process-steps-modern" style="position: relative; max-width: 1000px; margin: 0 auto; display: block;">
+                            <div class="process-line" style="position: absolute; left: 60px; top: 0; bottom: 0; width: 3px; background: linear-gradient(180deg, #03BFCB 0%, #0288D1 100%); z-index: 0; border-radius: 2px;"></div>
+                            <div class="process-steps-container" style="position: relative; z-index: 1;">
+                                <div class="process-step-card" style="display: flex; gap: 30px; margin-bottom: 50px; position: relative;">
+                                    <div class="step-number-wrapper" style="flex-shrink: 0; width: 120px; display: flex; justify-content: center; align-items: flex-start; padding-top: 5px;">
+                                        <div class="step-number" style="width: 60px; height: 60px; background: linear-gradient(135deg, #03BFCB 0%, #0288D1 100%); border-radius: 50%; display: flex; align-items: center; justify-content: center; box-shadow: 0 8px 25px rgba(3, 191, 203, 0.3); position: relative; z-index: 2;">
+                                            <span style="font-size: 24px; font-weight: 800; color: #ffffff;">1</span>
+                                        </div>
+                                    </div>
+                                    <div class="step-content" style="flex-grow: 1; background: #ffffff; border-radius: 16px; padding: 30px; box-shadow: 0 5px 25px rgba(0,0,0,0.08); border: 1px solid rgba(3, 191, 203, 0.1); transition: all 0.3s ease;">
+                                        <div style="display: flex; align-items: center; gap: 15px; margin-bottom: 15px;">
+                                            <div style="width: 50px; height: 50px; background: linear-gradient(135deg, #03BFCB15 0%, #0288D115 100%); border-radius: 12px; display: flex; align-items: center; justify-content: center;">
+                                                <i class="im-pen" style="font-size: 24px; color: #03BFCB;"></i>
+                                            </div>
+                                            <h3 style="font-size: 24px; font-weight: 700; color: #1a1a1a; margin: 0;">Inscrição Inicial</h3>
+                                        </div>
+                                        <p style="font-size: 16px; line-height: 1.7; color: #555; margin: 0;">
+                                            Preenchimento de formulário de candidatura com dados da empresa ou profissional.
+                                        </p>
+                                    </div>
+                                </div>
+                                <div class="process-step-card" style="display: flex; gap: 30px; margin-bottom: 50px; position: relative;">
+                                    <div class="step-number-wrapper" style="flex-shrink: 0; width: 120px; display: flex; justify-content: center; align-items: flex-start; padding-top: 5px;">
+                                        <div class="step-number" style="width: 60px; height: 60px; background: linear-gradient(135deg, #03BFCB 0%, #0288D1 100%); border-radius: 50%; display: flex; align-items: center; justify-content: center; box-shadow: 0 8px 25px rgba(3, 191, 203, 0.3); position: relative; z-index: 2;">
+                                            <span style="font-size: 24px; font-weight: 800; color: #ffffff;">2</span>
+                                        </div>
+                                    </div>
+                                    <div class="step-content" style="flex-grow: 1; background: #ffffff; border-radius: 16px; padding: 30px; box-shadow: 0 5px 25px rgba(0,0,0,0.08); border: 1px solid rgba(3, 191, 203, 0.1); transition: all 0.3s ease;">
+                                        <div style="display: flex; align-items: center; gap: 15px; margin-bottom: 15px;">
+                                            <div style="width: 50px; height: 50px; background: linear-gradient(135deg, #03BFCB15 0%, #0288D115 100%); border-radius: 12px; display: flex; align-items: center; justify-content: center;">
+                                                <i class="im-file-check" style="font-size: 24px; color: #03BFCB;"></i>
+                                            </div>
+                                            <h3 style="font-size: 24px; font-weight: 700; color: #1a1a1a; margin: 0;">Análise de Perfil</h3>
+                                        </div>
+                                        <p style="font-size: 16px; line-height: 1.7; color: #555; margin: 0;">
+                                            Avaliação da estrutura, histórico e compatibilidade com os padrões da Awake Brasil.
+                                        </p>
+                                    </div>
+                                </div>
+                                <div class="process-step-card" style="display: flex; gap: 30px; margin-bottom: 50px; position: relative;">
+                                    <div class="step-number-wrapper" style="flex-shrink: 0; width: 120px; display: flex; justify-content: center; align-items: flex-start; padding-top: 5px;">
+                                        <div class="step-number" style="width: 60px; height: 60px; background: linear-gradient(135deg, #03BFCB 0%, #0288D1 100%); border-radius: 50%; display: flex; align-items: center; justify-content: center; box-shadow: 0 8px 25px rgba(3, 191, 203, 0.3); position: relative; z-index: 2;">
+                                            <span style="font-size: 24px; font-weight: 800; color: #ffffff;">3</span>
+                                        </div>
+                                    </div>
+                                    <div class="step-content" style="flex-grow: 1; background: #ffffff; border-radius: 16px; padding: 30px; box-shadow: 0 5px 25px rgba(0,0,0,0.08); border: 1px solid rgba(3, 191, 203, 0.1); transition: all 0.3s ease;">
+                                        <div style="display: flex; align-items: center; gap: 15px; margin-bottom: 15px;">
+                                            <div style="width: 50px; height: 50px; background: linear-gradient(135deg, #03BFCB15 0%, #0288D115 100%); border-radius: 12px; display: flex; align-items: center; justify-content: center;">
+                                                <i class="im-support" style="font-size: 24px; color: #03BFCB;"></i>
+                                            </div>
+                                            <h3 style="font-size: 24px; font-weight: 700; color: #1a1a1a; margin: 0;">Adesão e Treinamento</h3>
+                                        </div>
+                                        <p style="font-size: 16px; line-height: 1.7; color: #555; margin: 0;">
+                                            Contrato de parceria, entrega de materiais, onboarding e capacitação técnica.
+                                        </p>
+                                    </div>
+                                </div>
+                                <div class="process-step-card" style="display: flex; gap: 30px; margin-bottom: 50px; position: relative;">
+                                    <div class="step-number-wrapper" style="flex-shrink: 0; width: 120px; display: flex; justify-content: center; align-items: flex-start; padding-top: 5px;">
+                                        <div class="step-number" style="width: 60px; height: 60px; background: linear-gradient(135deg, #03BFCB 0%, #0288D1 100%); border-radius: 50%; display: flex; align-items: center; justify-content: center; box-shadow: 0 8px 25px rgba(3, 191, 203, 0.3); position: relative; z-index: 2;">
+                                            <span style="font-size: 24px; font-weight: 800; color: #ffffff;">4</span>
+                                        </div>
+                                    </div>
+                                    <div class="step-content" style="flex-grow: 1; background: #ffffff; border-radius: 16px; padding: 30px; box-shadow: 0 5px 25px rgba(0,0,0,0.08); border: 1px solid rgba(3, 191, 203, 0.1); transition: all 0.3s ease;">
+                                        <div style="display: flex; align-items: center; gap: 15px; margin-bottom: 15px;">
+                                            <div style="width: 50px; height: 50px; background: linear-gradient(135deg, #03BFCB15 0%, #0288D115 100%); border-radius: 12px; display: flex; align-items: center; justify-content: center;">
+                                                <i class="im-globe" style="font-size: 24px; color: #03BFCB;"></i>
+                                            </div>
+                                            <h3 style="font-size: 24px; font-weight: 700; color: #1a1a1a; margin: 0;">Integração à Rede</h3>
+                                        </div>
+                                        <p style="font-size: 16px; line-height: 1.7; color: #555; margin: 0;">
+                                            Acesso ao portal interno de agentes, oportunidades e acompanhamento da primeira operação.
+                                        </p>
+                                    </div>
+                                </div>
+                                <div class="process-step-card" style="display: flex; gap: 30px; margin-bottom: 0; position: relative;">
+                                    <div class="step-number-wrapper" style="flex-shrink: 0; width: 120px; display: flex; justify-content: center; align-items: flex-start; padding-top: 5px;">
+                                        <div class="step-number" style="width: 60px; height: 60px; background: linear-gradient(135deg, #03BFCB 0%, #0288D1 100%); border-radius: 50%; display: flex; align-items: center; justify-content: center; box-shadow: 0 8px 25px rgba(3, 191, 203, 0.3); position: relative; z-index: 2;">
+                                            <span style="font-size: 24px; font-weight: 800; color: #ffffff;">5</span>
+                                        </div>
+                                    </div>
+                                    <div class="step-content" style="flex-grow: 1; background: #ffffff; border-radius: 16px; padding: 30px; box-shadow: 0 5px 25px rgba(0,0,0,0.08); border: 1px solid rgba(3, 191, 203, 0.1); transition: all 0.3s ease;">
+                                        <div style="display: flex; align-items: center; gap: 15px; margin-bottom: 15px;">
+                                            <div style="width: 50px; height: 50px; background: linear-gradient(135deg, #03BFCB15 0%, #0288D115 100%); border-radius: 12px; display: flex; align-items: center; justify-content: center;">
+                                                <i class="im-bar-chart2" style="font-size: 24px; color: #03BFCB;"></i>
+                                            </div>
+                                            <h3 style="font-size: 24px; font-weight: 700; color: #1a1a1a; margin: 0;">Atuação e Acompanhamento</h3>
+                                        </div>
+                                        <p style="font-size: 16px; line-height: 1.7; color: #555; margin: 0;">
+                                            Desenvolvimento de negócio, relatórios, metas e suporte contínuo.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-lg-12">
+                        <div class="text-center" style="margin-top: 60px; padding: 50px; background: linear-gradient(135deg, rgba(3, 191, 203, 0.05) 0%, rgba(2, 136, 209, 0.05) 100%); border-radius: 20px; border: 1px solid rgba(3, 191, 203, 0.1); max-width: 900px; margin-left: auto; margin-right: auto;">
+                            <h3 style="font-size: 28px; font-weight: 700; color: #1a1a1a; margin-bottom: 20px; text-align: center;">Deseja tornar-se Agente Credenciado?</h3>
+                            <p style="font-size: 18px; line-height: 1.7; color: #666; margin-bottom: 35px; max-width: 700px; margin-left: auto; margin-right: auto; text-align: center;">
+                                Entre em contato com nossa equipe de expansão e descubra como fazer parte da nossa rede de agentes credenciados.
+                            </p>
+                            <div style="display: flex; justify-content: center; gap: 15px; flex-wrap: wrap;">
+                                <a href="#contato" class="btn btn-sm" style="display: inline-flex; align-items: center; gap: 8px;">
+                                    <span>Enviar Candidatura</span>
+                                    <i class="im-arrow-right" style="font-size: 14px;"></i>
+                                </a>
+                                <a href="#contato" class="btn btn-border btn-sm" style="display: inline-flex; align-items: center; gap: 8px;">
+                                    <span>Fale com nosso time de expansão</span>
+                                    <i class="im-arrow-right" style="font-size: 14px;"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="contato" class="section-base section-color" style="background: linear-gradient(180deg, #f8f9fa 0%, #ffffff 100%); padding: 80px 0;">
+            <div class="container">
+                <div class="title" data-anima="fade-bottom" data-time="1000" style="text-align: center; margin-bottom: 50px;">
+                    <p style="font-size: 14px; color: #03BFCB; text-transform: uppercase; letter-spacing: 1px; font-weight: 700; margin-bottom: 10px;">Contato</p>
+                    <h2 style="font-size: 42px; font-weight: 800; color: #1a1a1a; line-height: 1.2; margin-bottom: 20px;">Entre em Contato Conosco</h2>
+                    <p style="max-width: 800px; margin: 0 auto; font-size: 17px; color: #666; line-height: 1.7;">
+                        Estamos à disposição para atendê-lo com excelência, esclarecendo dúvidas, apresentando oportunidades ou iniciando uma parceria estratégica.
+                    </p>
+                    </div>
+                <div class="row" data-anima="fade-bottom" data-time="1000" style="margin-bottom: 60px;">
+                    <div class="col-lg-6">
+                        <div style="background: #ffffff; border-radius: 20px; padding: 40px; box-shadow: 0 10px 40px rgba(0,0,0,0.08); border: 1px solid rgba(3, 191, 203, 0.1); height: 100%;">
+                            <div style="width: 60px; height: 60px; background: linear-gradient(135deg, #03BFCB 0%, #0288D1 100%); border-radius: 16px; display: flex; align-items: center; justify-content: center; margin-bottom: 30px; box-shadow: 0 10px 30px rgba(3, 191, 203, 0.3);">
+                                <i class="im-location" style="font-size: 32px; color: #ffffff;"></i>
+                            </div>
+                            <h3 style="font-size: 26px; font-weight: 700; color: #1a1a1a; margin-bottom: 25px;">Informações de Contato</h3>
+                            <div style="display: flex; flex-direction: column; gap: 20px;">
+                                <div style="display: flex; align-items: start; gap: 15px;">
+                                    <div style="width: 40px; height: 40px; background: linear-gradient(135deg, #03BFCB15 0%, #0288D115 100%); border-radius: 10px; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+                                        <i class="im-phone" style="font-size: 20px; color: #03BFCB;"></i>
+                                    </div>
+                                    <div>
+                                        <div style="font-size: 14px; color: #666; margin-bottom: 5px; font-weight: 600;">Telefone / WhatsApp (SC)</div>
+                                        <div style="font-size: 18px; font-weight: 700; color: #1a1a1a;">(48) 3209-2800</div>
+                                    </div>
+                                </div>
+                                <div style="display: flex; align-items: start; gap: 15px;">
+                                    <div style="width: 40px; height: 40px; background: linear-gradient(135deg, #03BFCB15 0%, #0288D115 100%); border-radius: 10px; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+                                        <i class="im-phone" style="font-size: 20px; color: #03BFCB;"></i>
+                                    </div>
+                                    <div>
+                                        <div style="font-size: 14px; color: #666; margin-bottom: 5px; font-weight: 600;">Telefone / WhatsApp (SP)</div>
+                                        <div style="font-size: 18px; font-weight: 700; color: #1a1a1a;">(11) 91698-6787</div>
+                                    </div>
+                                </div>
+                                <div style="display: flex; align-items: start; gap: 15px;">
+                                    <div style="width: 40px; height: 40px; background: linear-gradient(135deg, #03BFCB15 0%, #0288D115 100%); border-radius: 10px; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+                                        <i class="im-mail" style="font-size: 20px; color: #03BFCB;"></i>
+                                    </div>
+                                    <div>
+                                        <div style="font-size: 14px; color: #666; margin-bottom: 5px; font-weight: 600;">E-mail Corporativo</div>
+                                        <div style="font-size: 18px; font-weight: 700; color: #1a1a1a;">contato@grupoawakebrasil.com</div>
+                                    </div>
+                                </div>
+                                <div style="display: flex; align-items: start; gap: 15px;">
+                                    <div style="width: 40px; height: 40px; background: linear-gradient(135deg, #03BFCB15 0%, #0288D115 100%); border-radius: 10px; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+                                        <i class="im-clock" style="font-size: 20px; color: #03BFCB;"></i>
+                                    </div>
+                                    <div>
+                                        <div style="font-size: 14px; color: #666; margin-bottom: 5px; font-weight: 600;">Horário de Funcionamento</div>
+                                        <div style="font-size: 18px; font-weight: 700; color: #1a1a1a;">Segunda a Sexta-feira, das 09h às 18h</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div style="margin-top: 40px; padding-top: 30px; border-top: 1px solid rgba(3, 191, 203, 0.1);">
+                                <h3 style="font-size: 22px; font-weight: 700; color: #1a1a1a; margin-bottom: 20px;">Localização</h3>
+                                <div style="display: flex; flex-direction: column; gap: 15px;">
+                                    <div style="display: flex; align-items: start; gap: 15px;">
+                                        <div style="width: 40px; height: 40px; background: linear-gradient(135deg, #03BFCB15 0%, #0288D115 100%); border-radius: 10px; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+                                            <i class="im-location" style="font-size: 20px; color: #03BFCB;"></i>
+                                        </div>
+                                        <div>
+                                            <div style="font-size: 14px; color: #666; margin-bottom: 5px; font-weight: 600;">Matriz</div>
+                                            <div style="font-size: 16px; font-weight: 700; color: #1a1a1a;">Curitiba/PR</div>
+                                        </div>
+                                    </div>
+                                    <div style="display: flex; align-items: start; gap: 15px;">
+                                        <div style="width: 40px; height: 40px; background: linear-gradient(135deg, #03BFCB15 0%, #0288D115 100%); border-radius: 10px; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+                                            <i class="im-location" style="font-size: 20px; color: #03BFCB;"></i>
+                                        </div>
+                                        <div>
+                                            <div style="font-size: 14px; color: #666; margin-bottom: 5px; font-weight: 600;">Filiais</div>
+                                            <div style="font-size: 16px; font-weight: 700; color: #1a1a1a;">São Paulo/SP e Florianópolis/SC</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div style="background: linear-gradient(135deg, rgba(3, 191, 203, 0.05) 0%, rgba(2, 136, 209, 0.05) 100%); border-radius: 20px; padding: 40px; border: 1px solid rgba(3, 191, 203, 0.1); height: 100%;">
+                            <div style="width: 60px; height: 60px; background: linear-gradient(135deg, #03BFCB 0%, #0288D1 100%); border-radius: 16px; display: flex; align-items: center; justify-content: center; margin-bottom: 30px; box-shadow: 0 10px 30px rgba(3, 191, 203, 0.3);">
+                                <i class="im-support" style="font-size: 32px; color: #ffffff;"></i>
+                            </div>
+                            <h3 style="font-size: 26px; font-weight: 700; color: #1a1a1a; margin-bottom: 20px;">Entre em Contato</h3>
+                            <p style="font-size: 16px; line-height: 1.7; color: #666; margin-bottom: 30px;">
+                                Estamos à disposição para atendê-lo com excelência. Entre em contato através dos nossos canais de comunicação.
+                            </p>
+                            <div style="display: flex; flex-direction: column; gap: 20px;">
+                                <a href="tel:+554832092800" style="display: flex; align-items: center; gap: 15px; padding: 20px; background: #ffffff; border-radius: 12px; text-decoration: none; transition: all 0.3s ease; border: 1px solid rgba(3, 191, 203, 0.1);">
+                                    <div style="width: 50px; height: 50px; background: linear-gradient(135deg, #03BFCB 0%, #0288D1 100%); border-radius: 12px; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+                                        <i class="im-phone" style="font-size: 24px; color: #ffffff;"></i>
+                                    </div>
+                                    <div>
+                                        <div style="font-size: 14px; color: #666; margin-bottom: 5px;">Telefone / WhatsApp (SC)</div>
+                                        <div style="font-size: 18px; font-weight: 700; color: #1a1a1a;">(48) 3209-2800</div>
+                                    </div>
+                                </a>
+                                <a href="tel:+5511916986787" style="display: flex; align-items: center; gap: 15px; padding: 20px; background: #ffffff; border-radius: 12px; text-decoration: none; transition: all 0.3s ease; border: 1px solid rgba(3, 191, 203, 0.1);">
+                                    <div style="width: 50px; height: 50px; background: linear-gradient(135deg, #03BFCB 0%, #0288D1 100%); border-radius: 12px; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+                                        <i class="im-phone" style="font-size: 24px; color: #ffffff;"></i>
+                                    </div>
+                                    <div>
+                                        <div style="font-size: 14px; color: #666; margin-bottom: 5px;">Telefone / WhatsApp (SP)</div>
+                                        <div style="font-size: 18px; font-weight: 700; color: #1a1a1a;">(11) 91698-6787</div>
+                                    </div>
+                                </a>
+                                <a href="mailto:contato@grupoawakebrasil.com" style="display: flex; align-items: center; gap: 15px; padding: 20px; background: #ffffff; border-radius: 12px; text-decoration: none; transition: all 0.3s ease; border: 1px solid rgba(3, 191, 203, 0.1);">
+                                    <div style="width: 50px; height: 50px; background: linear-gradient(135deg, #03BFCB 0%, #0288D1 100%); border-radius: 12px; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+                                        <i class="im-mail" style="font-size: 24px; color: #ffffff;"></i>
+                                    </div>
+                                    <div>
+                                        <div style="font-size: 14px; color: #666; margin-bottom: 5px;">E-mail Corporativo</div>
+                                        <div style="font-size: 18px; font-weight: 700; color: #1a1a1a;">contato@grupoawakebrasil.com</div>
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="text-center" style="margin-top: 60px; padding: 50px; background: linear-gradient(135deg, rgba(3, 191, 203, 0.05) 0%, rgba(2, 136, 209, 0.05) 100%); border-radius: 20px; border: 1px solid rgba(3, 191, 203, 0.1);">
+                    <p style="font-size: 18px; line-height: 1.7; color: #666; margin-bottom: 30px; max-width: 700px; margin-left: auto; margin-right: auto;">
+                        Se preferir atendimento direto, utilize nossos canais de WhatsApp ou telefone. Para solicitações de parceria, investimento ou credenciamento de agente, clique no botão abaixo:
+                    </p>
+                    <a href="#agente-credenciado" class="btn btn-sm" style="display: inline-flex; align-items: center; gap: 8px;">
+                        <span>Solicitar Contato</span>
+                        <i class="im-arrow-right" style="font-size: 14px;"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+        <section class="section-base section-color">
+            <div class="container">
+                <table class="table table-grid table-border table-logos table-full-sm" data-anima="fade-bottom" data-time="1000">
+                    <tbody>
+                        <tr>
+                            <td><img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=374&h=103&fit=crop" alt="Parceiro 1" /></td>
+                            <td><img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=374&h=103&fit=crop" alt="Parceiro 2" /></td>
+                            <td><img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=374&h=103&fit=crop" alt="Parceiro 3" /></td>
+                            <td><img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=374&h=103&fit=crop" alt="Parceiro 4" /></td>
+                            <td><img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=374&h=103&fit=crop" alt="Parceiro 5" /></td>
+                        </tr>
+                    </tbody>
+                </table>      
+            </div>
+        </section>
+    </main>
+    <i class="scroll-top-btn scroll-top show"></i>
+    <footer id="contato" class="light">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4">
+                    <h3>Grupo Awake Brasil</h3>
+                    <p>Especialistas em Investimentos em Leilão de Imóveis desde 2010. Mais de 11 bilhões em ativos geridos e 300+ investidores ativos em todo Brasil.</p>
+                    <div class="icon-links icon-social icon-links-grid social-colors">
+                        <a class="facebook" href="#" target="_blank"><i class="icon-facebook"></i></a>
+                        <a class="twitter" href="#" target="_blank"><i class="icon-twitter"></i></a>
+                        <a class="instagram" href="#" target="_blank"><i class="icon-instagram"></i></a>
+                        <a class="linkedin" href="#" target="_blank"><i class="icon-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <h3>Links Úteis</h3>
+                    <ul class="icon-list icon-line">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#sobre">Sobre Nós</a></li>
+                        <li><a href="#clientes-parceiros">Clientes & Parceiros</a></li>
+                        <li><a href="#oportunidades">Oportunidades</a></li>
+                        <li><a href="#agente-credenciado">Agente Credenciado</a></li>
+                        <li><a href="#contato">Contato</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4">
+                    <ul class="text-list text-list-line">
+                        <li><b>Matriz - Curitiba/PR</b><hr /><p>Curitiba, Paraná</p></li>
+                        <li><b>Filiais</b><hr /><p>São Paulo/SP e Florianópolis/SC</p></li>
+                        <li><b>Email</b><hr /><p>contato@grupoawakebrasil.com</p></li>
+                        <li><b>Telefone</b><hr /><p>(48) 3209-2800 | (11) 91698-6787</p></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bar">
+            <div class="container">
+                <span>© 2024 Grupo Awake Brasil - Investimentos em Leilão de Imóveis. Todos os direitos reservados.</span>
+                <span><a href="#contato">Fale Conosco</a> | <a href="#">Política de Privacidade</a></span>
+            </div>
+        </div>
+        <link rel="stylesheet" href="themekit/media/icons/iconsmind/line-icons.min.css">
+        <script src="themekit/scripts/jquery.min.js"></script>
+        <script src="themekit/scripts/main.js"></script>
+        <script src="themekit/scripts/parallax.min.js"></script>
+        <script src="themekit/scripts/glide.min.js"></script>
+        <script src="themekit/scripts/custom.js"></script>
+        <script src="themekit/scripts/progress.js"></script>
+        <script src="themekit/scripts/tab-accordion.js"></script>
+        <script src="themekit/scripts/magnific-popup.min.js"></script>
+        <script src="themekit/scripts/imagesloaded.min.js"></script>
+        <script src="themekit/scripts/contact-form/contact-form.js"></script>
+        <script>
+            // Carrossel Hero - Alternância Automática de Imagens
+            document.addEventListener('DOMContentLoaded', function() {
+                const images = [
+                    {
+                        url: 'https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=800&h=600&fit=crop&q=90',
+                        alt: 'Investimentos Imobiliários'
+                    },
+                    {
+                        url: 'https://images.unsplash.com/photo-1521791136064-7986c2920216?w=800&h=600&fit=crop&q=90',
+                        alt: 'Equipe Awake Brasil'
+                    },
+                    {
+                        url: 'https://images.unsplash.com/photo-1556761175-5973dc0f32e7?w=800&h=600&fit=crop&q=90',
+                        alt: 'Escritórios Awake'
+                    },
+                    {
+                        url: 'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=800&h=600&fit=crop&q=90',
+                        alt: 'Gestão de Propriedades'
+                    }
+                ];
+                
+                const mainImg = document.getElementById('hero-main-img');
+                if (!mainImg) return;
+                
+                let currentIndex = 0;
+                let autoplayInterval;
+                
+                function changeImage(index) {
+                    if (index < 0 || index >= images.length) return;
+                    
+                    currentIndex = index;
+                    
+                    // Atualiza imagem principal com fade suave
+                    mainImg.style.opacity = '0';
+                    setTimeout(() => {
+                        mainImg.src = images[index].url;
+                        mainImg.alt = images[index].alt;
+                        mainImg.style.opacity = '1';
+                    }, 200);
+                }
+                
+                function nextImage() {
+                    const nextIndex = (currentIndex + 1) % images.length;
+                    changeImage(nextIndex);
+                }
+                
+                function startAutoplay() {
+                    autoplayInterval = setInterval(nextImage, 4000);
+                }
+                
+                function stopAutoplay() {
+                    if (autoplayInterval) {
+                        clearInterval(autoplayInterval);
+                    }
+                }
+                
+                // Pausar autoplay ao passar mouse na imagem
+                const galleryWrapper = document.querySelector('.hero-image-gallery');
+                if (galleryWrapper) {
+                    galleryWrapper.addEventListener('mouseenter', stopAutoplay);
+                    galleryWrapper.addEventListener('mouseleave', startAutoplay);
+                }
+                
+                // Inicializar
+                mainImg.style.transition = 'opacity 0.4s ease';
+                changeImage(0);
+                startAutoplay();
+            });
+        </script>
+    </footer>
+</body>
+</html>
+</html>
