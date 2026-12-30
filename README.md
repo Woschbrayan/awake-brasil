@@ -1,37 +1,36 @@
-# Awake Brasil - Site Institucional
+# Awake Brasil Website
 
-Site institucional da Awake Brasil - Investimentos Imobiliários
+One-page website in Portuguese for Grupo Awake Brasil, a company that invests in real estate auctions. It has a video header, services, partner sections, a timeline and contact details.
 
-## 🚀 Tecnologias
+![Home page](docs/home.jpg)
 
-- HTML5
-- CSS3
-- JavaScript
-- Bootstrap Grid
-- Glide.js (Carrosséis)
-- Magnific Popup (Lightbox)
+## Stack
 
-## 📋 Estrutura
+HTML, CSS and JavaScript with jQuery, Glide.js and Magnific Popup, built on the Themekit theme. Photos are loaded from Unsplash.
 
-```
-awake-brasil/
-├── index.html          # Página principal
-├── skin.css            # Estilos customizados
-├── media/              # Imagens e vídeos
-├── themekit/           # Biblioteca de componentes e scripts
-└── .htaccess           # Configurações Apache
+## Run it
+
+```bash
+git clone https://github.com/Woschbrayan/awake-brasil.git
+cd awake-brasil
+python3 -m http.server 8000
 ```
 
-## 🌐 Funcionalidades
+Open http://localhost:8000.
 
-- Design responsivo
-- Seção Hero com carrossel de imagens
-- Cards de serviços
-- Seção sobre a empresa
-- Formulário de contato
-- Navegação suave entre seções
+## Structure
 
-## 📝 Licença
+| Path | Contents |
+|---|---|
+| `index.html` | The page and its own styles |
+| `skin.css` | Colors and typography |
+| `media/` | Logos and the header video |
+| `themekit/` | Theme styles and scripts in use |
 
-Este projeto é propriedade da Awake Brasil.
+## Tests
 
+```bash
+node --test
+```
+
+The test checks that every local link, picture, script and stylesheet file used by the pages exists. It needs Node.js 22 and no packages. CI runs it on every pull request.
